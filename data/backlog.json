@@ -1,23 +1,613 @@
 [
   {
-    "zone": "1",
-    "area_id": "A05",
-    "station_name": "CTO SC",
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "BT ĐỒNG KHỞI",
     "status": "Inbound",
-    "volume": 6,
-    "weight_ton": 0.14275,
+    "volume": 1,
+    "weight_ton": 0.007,
     "capacity": 780,
-    "op_date": "2026-12-08"
+    "op_date": "2026-11-30"
   },
   {
     "zone": "1",
     "area_id": "A06",
     "station_name": "BN HUB",
     "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0485,
+    "volume": 6,
+    "weight_ton": 0.07471,
     "capacity": 1400,
+    "op_date": "2026-12-19"
+  },
+  {
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
+    "status": "Inbound",
+    "volume": 8,
+    "weight_ton": 0.05454,
+    "capacity": 780,
+    "op_date": "2026-11-27"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "SG BÌNH HƯNG",
+    "status": "Inbound",
+    "volume": 40,
+    "weight_ton": 0.34288,
+    "capacity": 780,
+    "op_date": "2026-11-26"
+  },
+  {
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
+    "status": "Inbound",
+    "volume": 3,
+    "weight_ton": 0.01826,
+    "capacity": 780,
     "op_date": "2026-11-30"
+  },
+  {
+    "zone": "1",
+    "area_id": "A05",
+    "station_name": "CTO SC",
+    "status": "Inbound",
+    "volume": 1104,
+    "weight_ton": 10.35447,
+    "capacity": 780,
+    "op_date": "2026-12-26"
+  },
+  {
+    "zone": "1",
+    "area_id": "A16",
+    "station_name": "SG THỦ ĐỨC",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.00936,
+    "capacity": 780,
+    "op_date": "2026-12-09"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "SG BÌNH HƯNG",
+    "status": "Inbound",
+    "volume": 21,
+    "weight_ton": 0.16472,
+    "capacity": 780,
+    "op_date": "2026-11-27"
+  },
+  {
+    "zone": "1",
+    "area_id": "A17",
+    "station_name": "TG TRUNG AN",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0065,
+    "capacity": 780,
+    "op_date": "2026-12-17"
+  },
+  {
+    "zone": "3",
+    "area_id": "C10",
+    "station_name": "SG XUÂN HÒA",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.00667,
+    "capacity": 780,
+    "op_date": "2026-12-03"
+  },
+  {
+    "zone": "2",
+    "area_id": "B14",
+    "station_name": "SG VĨNH LỘC",
+    "status": "Inbound",
+    "volume": 78,
+    "weight_ton": 1.5212,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "2",
+    "area_id": "B09",
+    "station_name": "SG TÂN TẠO",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.06305,
+    "capacity": 780,
+    "op_date": "2026-12-21"
+  },
+  {
+    "zone": "2",
+    "area_id": "B15",
+    "station_name": "SG TÂN NHỰT",
+    "status": "Inbound",
+    "volume": 3,
+    "weight_ton": 0.0207,
+    "capacity": 780,
+    "op_date": "2026-11-30"
+  },
+  {
+    "zone": "1",
+    "area_id": "A12",
+    "station_name": "TG HÒA KHÁNH",
+    "status": "Inbound",
+    "volume": 31,
+    "weight_ton": 0.28838,
+    "capacity": 780,
+    "op_date": "2026-12-26"
+  },
+  {
+    "zone": "1",
+    "area_id": "A06",
+    "station_name": "BN HUB",
+    "status": "Inbound",
+    "volume": 3,
+    "weight_ton": 0.04312,
+    "capacity": 1400,
+    "op_date": "2026-11-08"
+  },
+  {
+    "zone": "3",
+    "area_id": "C16",
+    "station_name": "SG NHƠN ĐỨC",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0065,
+    "capacity": 780,
+    "op_date": "2026-12-21"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "HCM HUB",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0095,
+    "capacity": 780,
+    "op_date": "2026-11-03"
+  },
+  {
+    "zone": "2",
+    "area_id": "B14",
+    "station_name": "SG VĨNH LỘC",
+    "status": "Inbound",
+    "volume": 8,
+    "weight_ton": 0.04895,
+    "capacity": 780,
+    "op_date": "2026-12-14"
+  },
+  {
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.01328,
+    "capacity": 780,
+    "op_date": "2026-11-26"
+  },
+  {
+    "zone": "1",
+    "area_id": "A18",
+    "station_name": "VL CHỢ LÁCH",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.008,
+    "capacity": 780,
+    "op_date": "2026-12-03"
+  },
+  {
+    "zone": "2",
+    "area_id": "B07",
+    "station_name": "SG TÂN SƠN NHÌ",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.01717,
+    "capacity": 780,
+    "op_date": "2026-11-27"
+  },
+  {
+    "zone": "2",
+    "area_id": "B15",
+    "station_name": "SG TÂN NHỰT",
+    "status": "Inbound",
+    "volume": 86,
+    "weight_ton": 0.78686,
+    "capacity": 780,
+    "op_date": "2026-12-26"
+  },
+  {
+    "zone": "3",
+    "area_id": "C17",
+    "station_name": "BD ĐÔNG HÒA",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0095,
+    "capacity": 780,
+    "op_date": "2026-11-27"
+  },
+  {
+    "zone": "1",
+    "area_id": "A05",
+    "station_name": "CTO SC",
+    "status": "Inbound",
+    "volume": 3,
+    "weight_ton": 0.02648,
+    "capacity": 780,
+    "op_date": "2026-12-03"
+  },
+  {
+    "zone": "3",
+    "area_id": "C12",
+    "station_name": "SG PHÚ NHUẬN",
+    "status": "Inbound",
+    "volume": 188,
+    "weight_ton": 1.8008,
+    "capacity": 780,
+    "op_date": "2026-12-24"
+  },
+  {
+    "zone": "5",
+    "area_id": "Z01",
+    "station_name": "DT TN",
+    "status": "Inbound",
+    "volume": 19,
+    "weight_ton": 0.16357,
+    "capacity": 780,
+    "op_date": "2026-12-09"
+  },
+  {
+    "zone": "3",
+    "area_id": "C08",
+    "station_name": "TG GÒ CÔNG",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0475,
+    "capacity": 780,
+    "op_date": "2026-12-07"
+  },
+  {
+    "zone": "2",
+    "area_id": "B14",
+    "station_name": "SG VĨNH LỘC",
+    "status": "Inbound",
+    "volume": 3,
+    "weight_ton": 0.075,
+    "capacity": 780,
+    "op_date": "2026-11-30"
+  },
+  {
+    "zone": "2",
+    "area_id": "B14",
+    "station_name": "SG VĨNH LỘC",
+    "status": "Inbound",
+    "volume": 84,
+    "weight_ton": 0.91016,
+    "capacity": 780,
+    "op_date": "2026-12-26"
+  },
+  {
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
+    "status": "Inbound",
+    "volume": 6,
+    "weight_ton": 0.06391,
+    "capacity": 780,
+    "op_date": "2026-12-01"
+  },
+  {
+    "zone": "2",
+    "area_id": "B15",
+    "station_name": "SG TÂN NHỰT",
+    "status": "Inbound",
+    "volume": 18,
+    "weight_ton": 0.14118,
+    "capacity": 780,
+    "op_date": "2026-12-23"
+  },
+  {
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
+    "status": "Inbound",
+    "volume": 5,
+    "weight_ton": 0.1399,
+    "capacity": 780,
+    "op_date": "2026-12-14"
+  },
+  {
+    "zone": "2",
+    "area_id": "B08",
+    "station_name": "SG CỦ CHI",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0127,
+    "capacity": 780,
+    "op_date": "2026-12-07"
+  },
+  {
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
+    "status": "Inbound",
+    "volume": 3,
+    "weight_ton": 0.0186,
+    "capacity": 780,
+    "op_date": "2026-11-29"
+  },
+  {
+    "zone": "2",
+    "area_id": "B14",
+    "station_name": "SG VĨNH LỘC",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.01,
+    "capacity": 780,
+    "op_date": "2026-11-27"
+  },
+  {
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
+    "status": "Inbound",
+    "volume": 79,
+    "weight_ton": 0.71004,
+    "capacity": 780,
+    "op_date": "2026-12-24"
+  },
+  {
+    "zone": "2",
+    "area_id": "B15",
+    "station_name": "SG TÂN NHỰT",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0158,
+    "capacity": 780,
+    "op_date": "2026-12-09"
+  },
+  {
+    "zone": "1",
+    "area_id": "A17",
+    "station_name": "TG TRUNG AN",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0209,
+    "capacity": 780,
+    "op_date": "2026-12-13"
+  },
+  {
+    "zone": "1",
+    "area_id": "A05",
+    "station_name": "CTO SC",
+    "status": "Inbound",
+    "volume": 8,
+    "weight_ton": 0.22706,
+    "capacity": 780,
+    "op_date": "2026-12-04"
+  },
+  {
+    "zone": "2",
+    "area_id": "B11",
+    "station_name": "SG AN PHÚ ĐÔNG",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0059,
+    "capacity": 780,
+    "op_date": "2026-12-01"
+  },
+  {
+    "zone": "2",
+    "area_id": "B09",
+    "station_name": "SG TÂN TẠO",
+    "status": "Inbound",
+    "volume": 198,
+    "weight_ton": 1.95583,
+    "capacity": 780,
+    "op_date": "2026-12-26"
+  },
+  {
+    "zone": "3",
+    "area_id": "C07",
+    "station_name": "DC GIA ĐỊNH",
+    "status": "Inbound",
+    "volume": 3,
+    "weight_ton": 0.0393,
+    "capacity": 780,
+    "op_date": "2026-12-24"
+  },
+  {
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
+    "status": "Inbound",
+    "volume": 6,
+    "weight_ton": 0.0425,
+    "capacity": 780,
+    "op_date": "2026-12-05"
+  },
+  {
+    "zone": "3",
+    "area_id": "C03",
+    "station_name": "SG BÌNH LỢI TRUNG",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0191,
+    "capacity": 780,
+    "op_date": "2026-12-14"
+  },
+  {
+    "zone": "2",
+    "area_id": "B20",
+    "station_name": "LA ĐỨC HÒA",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.024,
+    "capacity": 780,
+    "op_date": "2026-12-04"
+  },
+  {
+    "zone": "3",
+    "area_id": "C04",
+    "station_name": "SG BÌNH TRỊ ĐÔNG",
+    "status": "Inbound",
+    "volume": 71,
+    "weight_ton": 0.69446,
+    "capacity": 780,
+    "op_date": "2026-12-26"
+  },
+  {
+    "zone": "2",
+    "area_id": "B09",
+    "station_name": "SG TÂN TẠO",
+    "status": "Inbound",
+    "volume": 121,
+    "weight_ton": 0.99512,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
+    "status": "Inbound",
+    "volume": 172,
+    "weight_ton": 1.69053,
+    "capacity": 780,
+    "op_date": "2026-12-26"
+  },
+  {
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
+    "status": "Inbound",
+    "volume": 49,
+    "weight_ton": 0.4846,
+    "capacity": 780,
+    "op_date": "2026-12-23"
+  },
+  {
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
+    "status": "Inbound",
+    "volume": 15,
+    "weight_ton": 0.12367,
+    "capacity": 780,
+    "op_date": "2026-12-22"
+  },
+  {
+    "zone": "2",
+    "area_id": "B09",
+    "station_name": "SG TÂN TẠO",
+    "status": "Inbound",
+    "volume": 6,
+    "weight_ton": 0.0606,
+    "capacity": 780,
+    "op_date": "2026-12-22"
+  },
+  {
+    "zone": "2",
+    "area_id": "B15",
+    "station_name": "SG TÂN NHỰT",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0052,
+    "capacity": 780,
+    "op_date": "2026-11-29"
+  },
+  {
+    "zone": "1",
+    "area_id": "A18",
+    "station_name": "VL CHỢ LÁCH",
+    "status": "Inbound",
+    "volume": 43,
+    "weight_ton": 0.41809,
+    "capacity": 780,
+    "op_date": "2026-12-26"
+  },
+  {
+    "zone": "1",
+    "area_id": "A16",
+    "station_name": "SG THỦ ĐỨC",
+    "status": "Inbound",
+    "volume": 3,
+    "weight_ton": 0.0497,
+    "capacity": 780,
+    "op_date": "2026-12-23"
+  },
+  {
+    "zone": "2",
+    "area_id": "B20",
+    "station_name": "LA ĐỨC HÒA",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0132,
+    "capacity": 780,
+    "op_date": "2026-12-12"
+  },
+  {
+    "zone": "1",
+    "area_id": "A16",
+    "station_name": "SG THỦ ĐỨC",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.011,
+    "capacity": 780,
+    "op_date": "2026-12-15"
+  },
+  {
+    "zone": "1",
+    "area_id": "A06",
+    "station_name": "BN HUB",
+    "status": "Inbound",
+    "volume": 42,
+    "weight_ton": 0.41902,
+    "capacity": 1400,
+    "op_date": "2026-12-26"
+  },
+  {
+    "zone": "3",
+    "area_id": "C04",
+    "station_name": "SG BÌNH TRỊ ĐÔNG",
+    "status": "Inbound",
+    "volume": 11,
+    "weight_ton": 0.10611,
+    "capacity": 780,
+    "op_date": "2026-12-24"
+  },
+  {
+    "zone": "2",
+    "area_id": "B19",
+    "station_name": "SG MINH XUÂN",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.007,
+    "capacity": 780,
+    "op_date": "2026-11-26"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "DN ĐÀ NẴNG",
+    "status": "Inbound",
+    "volume": 27,
+    "weight_ton": 0.20747,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "3",
+    "area_id": "C10",
+    "station_name": "SG XUÂN HÒA",
+    "status": "Inbound",
+    "volume": 3,
+    "weight_ton": 0.03649,
+    "capacity": 780,
+    "op_date": "2026-12-01"
   },
   {
     "zone": "2",
@@ -31,11 +621,191 @@
   },
   {
     "zone": "2",
-    "area_id": "B14",
-    "station_name": "SG VĨNH LỘC",
+    "area_id": "B07",
+    "station_name": "SG TÂN SƠN NHÌ",
     "status": "Inbound",
-    "volume": 93,
-    "weight_ton": 0.89533,
+    "volume": 1,
+    "weight_ton": 0.04361,
+    "capacity": 780,
+    "op_date": "2026-11-30"
+  },
+  {
+    "zone": "3",
+    "area_id": "C16",
+    "station_name": "SG NHƠN ĐỨC",
+    "status": "Inbound",
+    "volume": 97,
+    "weight_ton": 0.93118,
+    "capacity": 780,
+    "op_date": "2026-12-26"
+  },
+  {
+    "zone": "2",
+    "area_id": "B09",
+    "station_name": "SG TÂN TẠO",
+    "status": "Inbound",
+    "volume": 21,
+    "weight_ton": 0.19492,
+    "capacity": 780,
+    "op_date": "2026-12-23"
+  },
+  {
+    "zone": "3",
+    "area_id": "C04",
+    "station_name": "SG BÌNH TRỊ ĐÔNG",
+    "status": "Inbound",
+    "volume": 37,
+    "weight_ton": 0.33895,
+    "capacity": 780,
+    "op_date": "2026-12-20"
+  },
+  {
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
+    "status": "Inbound",
+    "volume": 135,
+    "weight_ton": 1.31855,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "1",
+    "area_id": "A16",
+    "station_name": "SG THỦ ĐỨC",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0067,
+    "capacity": 780,
+    "op_date": "2026-12-21"
+  },
+  {
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0155,
+    "capacity": 780,
+    "op_date": "2026-11-28"
+  },
+  {
+    "zone": "2",
+    "area_id": "B03",
+    "station_name": "SG BÌNH TÂN",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.01902,
+    "capacity": 780,
+    "op_date": "2026-11-28"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "SG HÒA HƯNG",
+    "status": "Inbound",
+    "volume": 74,
+    "weight_ton": 0.78128,
+    "capacity": 780,
+    "op_date": "2026-12-26"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "CT HƯNG THẠNH",
+    "status": "Inbound",
+    "volume": 4,
+    "weight_ton": 0.0288,
+    "capacity": 780,
+    "op_date": "2026-12-24"
+  },
+  {
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
+    "status": "Inbound",
+    "volume": 7,
+    "weight_ton": 0.07967,
+    "capacity": 780,
+    "op_date": "2026-12-21"
+  },
+  {
+    "zone": "3",
+    "area_id": "C12",
+    "station_name": "SG PHÚ NHUẬN",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0218,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "1",
+    "area_id": "A05",
+    "station_name": "CTO SC",
+    "status": "Inbound",
+    "volume": 9,
+    "weight_ton": 0.06799,
+    "capacity": 780,
+    "op_date": "2026-12-07"
+  },
+  {
+    "zone": "3",
+    "area_id": "C16",
+    "station_name": "SG NHƠN ĐỨC",
+    "status": "Inbound",
+    "volume": 14,
+    "weight_ton": 0.16838,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "1",
+    "area_id": "A05",
+    "station_name": "CTO SC",
+    "status": "Inbound",
+    "volume": 6,
+    "weight_ton": 0.14275,
+    "capacity": 780,
+    "op_date": "2026-12-08"
+  },
+  {
+    "zone": "2",
+    "area_id": "B15",
+    "station_name": "SG TÂN NHỰT",
+    "status": "Inbound",
+    "volume": 29,
+    "weight_ton": 0.21767,
+    "capacity": 780,
+    "op_date": "2026-12-24"
+  },
+  {
+    "zone": "1",
+    "area_id": "A06",
+    "station_name": "BN HUB",
+    "status": "Inbound",
+    "volume": 10,
+    "weight_ton": 0.06418,
+    "capacity": 1400,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "3",
+    "area_id": "C08",
+    "station_name": "TG GÒ CÔNG",
+    "status": "Inbound",
+    "volume": 22,
+    "weight_ton": 0.27519,
+    "capacity": 780,
+    "op_date": "2026-12-26"
+  },
+  {
+    "zone": "1",
+    "area_id": "A05",
+    "station_name": "CTO SC",
+    "status": "Inbound",
+    "volume": 11,
+    "weight_ton": 0.11905,
     "capacity": 780,
     "op_date": "2026-12-24"
   },
@@ -44,10 +814,480 @@
     "area_id": "A05",
     "station_name": "CTO SC",
     "status": "Inbound",
-    "volume": 225,
-    "weight_ton": 1.86616,
+    "volume": 134,
+    "weight_ton": 1.57527,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "2",
+    "area_id": "B14",
+    "station_name": "SG VĨNH LỘC",
+    "status": "Inbound",
+    "volume": 11,
+    "weight_ton": 0.1146,
+    "capacity": 780,
+    "op_date": "2026-12-23"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "VL TÂN BÌNH MINH",
+    "status": "Inbound",
+    "volume": 9,
+    "weight_ton": 0.08605,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "2",
+    "area_id": "B09",
+    "station_name": "SG TÂN TẠO",
+    "status": "Inbound",
+    "volume": 46,
+    "weight_ton": 0.46384,
     "capacity": 780,
     "op_date": "2026-12-24"
+  },
+  {
+    "zone": "2",
+    "area_id": "B14",
+    "station_name": "SG VĨNH LỘC",
+    "status": "Inbound",
+    "volume": 35,
+    "weight_ton": 0.29204,
+    "capacity": 780,
+    "op_date": "2026-12-24"
+  },
+  {
+    "zone": "1",
+    "area_id": "A05",
+    "station_name": "CTO SC",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.006,
+    "capacity": 780,
+    "op_date": "2026-11-28"
+  },
+  {
+    "zone": "3",
+    "area_id": "C10",
+    "station_name": "SG XUÂN HÒA",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.04551,
+    "capacity": 780,
+    "op_date": "2026-12-04"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "DN ĐÀ NẴNG",
+    "status": "Inbound",
+    "volume": 35,
+    "weight_ton": 0.31469,
+    "capacity": 780,
+    "op_date": "2026-12-26"
+  },
+  {
+    "zone": "1",
+    "area_id": "A05",
+    "station_name": "CTO SC",
+    "status": "Inbound",
+    "volume": 8,
+    "weight_ton": 0.14263,
+    "capacity": 780,
+    "op_date": "2026-12-23"
+  },
+  {
+    "zone": "2",
+    "area_id": "B14",
+    "station_name": "SG VĨNH LỘC",
+    "status": "Inbound",
+    "volume": 11,
+    "weight_ton": 0.06557,
+    "capacity": 780,
+    "op_date": "2026-12-22"
+  },
+  {
+    "zone": "3",
+    "area_id": "C07",
+    "station_name": "DC GIA ĐỊNH",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.006,
+    "capacity": 780,
+    "op_date": "2026-12-03"
+  },
+  {
+    "zone": "3",
+    "area_id": "C03",
+    "station_name": "SG BÌNH LỢI TRUNG",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0059,
+    "capacity": 780,
+    "op_date": "2026-12-01"
+  },
+  {
+    "zone": "2",
+    "area_id": "B10",
+    "station_name": "SG GÒ VẤP",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.00512,
+    "capacity": 780,
+    "op_date": "2026-12-01"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "DC THUẬN GIAO",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.012,
+    "capacity": 780,
+    "op_date": "2026-12-04"
+  },
+  {
+    "zone": "5",
+    "area_id": "Z01",
+    "station_name": "DT TN",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0354,
+    "capacity": 780,
+    "op_date": "2026-12-11"
+  },
+  {
+    "zone": "1",
+    "area_id": "A15",
+    "station_name": "LA TÂN AN",
+    "status": "Inbound",
+    "volume": 32,
+    "weight_ton": 0.26543,
+    "capacity": 780,
+    "op_date": "2026-12-26"
+  },
+  {
+    "zone": "3",
+    "area_id": "C04",
+    "station_name": "SG BÌNH TRỊ ĐÔNG",
+    "status": "Inbound",
+    "volume": 35,
+    "weight_ton": 0.41874,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "DC THUẬN GIAO",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0117,
+    "capacity": 780,
+    "op_date": "2026-12-05"
+  },
+  {
+    "zone": "1",
+    "area_id": "A05",
+    "station_name": "CTO SC",
+    "status": "Inbound",
+    "volume": 3,
+    "weight_ton": 0.0358,
+    "capacity": 780,
+    "op_date": "2026-12-02"
+  },
+  {
+    "zone": "1",
+    "area_id": "A05",
+    "station_name": "CTO SC",
+    "status": "Inbound",
+    "volume": 3,
+    "weight_ton": 0.0356,
+    "capacity": 780,
+    "op_date": "2026-12-05"
+  },
+  {
+    "zone": "3",
+    "area_id": "C10",
+    "station_name": "SG XUÂN HÒA",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0198,
+    "capacity": 780,
+    "op_date": "2026-11-30"
+  },
+  {
+    "zone": "3",
+    "area_id": "C10",
+    "station_name": "SG XUÂN HÒA",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.02344,
+    "capacity": 780,
+    "op_date": "2026-12-09"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "VL TÂN BÌNH MINH",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0053,
+    "capacity": 780,
+    "op_date": "2026-11-27"
+  },
+  {
+    "zone": "2",
+    "area_id": "B15",
+    "station_name": "SG TÂN NHỰT",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0194,
+    "capacity": 780,
+    "op_date": "2026-12-04"
+  },
+  {
+    "zone": "2",
+    "area_id": "B03",
+    "station_name": "SG BÌNH TÂN",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.031,
+    "capacity": 780,
+    "op_date": "2026-12-04"
+  },
+  {
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.039,
+    "capacity": 780,
+    "op_date": "2026-12-03"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "SG TÂN BÌNH CHÁNH",
+    "status": "Inbound",
+    "volume": 4,
+    "weight_ton": 0.02811,
+    "capacity": 780,
+    "op_date": "2026-12-26"
+  },
+  {
+    "zone": "2",
+    "area_id": "B15",
+    "station_name": "SG TÂN NHỰT",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0065,
+    "capacity": 780,
+    "op_date": "2026-12-01"
+  },
+  {
+    "zone": "5",
+    "area_id": "Z01",
+    "station_name": "DT TN",
+    "status": "Inbound",
+    "volume": 7,
+    "weight_ton": 0.06612,
+    "capacity": 780,
+    "op_date": "2026-12-08"
+  },
+  {
+    "zone": "1",
+    "area_id": "A15",
+    "station_name": "LA TÂN AN",
+    "status": "Inbound",
+    "volume": 8,
+    "weight_ton": 0.0874,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "2",
+    "area_id": "B02",
+    "station_name": "SG TÂN HƯNG",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.04494,
+    "capacity": 780,
+    "op_date": "2026-12-24"
+  },
+  {
+    "zone": "2",
+    "area_id": "B14",
+    "station_name": "SG VĨNH LỘC",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.006,
+    "capacity": 780,
+    "op_date": "2026-12-04"
+  },
+  {
+    "zone": "1",
+    "area_id": "A16",
+    "station_name": "SG THỦ ĐỨC",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0165,
+    "capacity": 780,
+    "op_date": "2026-12-17"
+  },
+  {
+    "zone": "1",
+    "area_id": "A12",
+    "station_name": "TG HÒA KHÁNH",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.008,
+    "capacity": 780,
+    "op_date": "2026-12-22"
+  },
+  {
+    "zone": "3",
+    "area_id": "C17",
+    "station_name": "BD ĐÔNG HÒA",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.059,
+    "capacity": 780,
+    "op_date": "2026-12-11"
+  },
+  {
+    "zone": "2",
+    "area_id": "B15",
+    "station_name": "SG TÂN NHỰT",
+    "status": "Inbound",
+    "volume": 3,
+    "weight_ton": 0.0177,
+    "capacity": 780,
+    "op_date": "2026-12-14"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "BL TP BẠC LIÊU",
+    "status": "Inbound",
+    "volume": 7,
+    "weight_ton": 0.07232,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "2",
+    "area_id": "B19",
+    "station_name": "SG MINH XUÂN",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0161,
+    "capacity": 780,
+    "op_date": "2026-12-08"
+  },
+  {
+    "zone": "5",
+    "area_id": "Z01",
+    "station_name": "DT TN",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0554,
+    "capacity": 780,
+    "op_date": "2026-12-17"
+  },
+  {
+    "zone": "1",
+    "area_id": "A15",
+    "station_name": "LA TÂN AN",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.006,
+    "capacity": 780,
+    "op_date": "2026-12-23"
+  },
+  {
+    "zone": "1",
+    "area_id": "A16",
+    "station_name": "SG THỦ ĐỨC",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0051,
+    "capacity": 780,
+    "op_date": "2026-11-30"
+  },
+  {
+    "zone": "2",
+    "area_id": "B05",
+    "station_name": "SG PHÚ LÂM",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.01102,
+    "capacity": 780,
+    "op_date": "2026-12-05"
+  },
+  {
+    "zone": "1",
+    "area_id": "A05",
+    "station_name": "CTO SC",
+    "status": "Inbound",
+    "volume": 3,
+    "weight_ton": 0.03037,
+    "capacity": 780,
+    "op_date": "2026-12-21"
+  },
+  {
+    "zone": "1",
+    "area_id": "A17",
+    "station_name": "TG TRUNG AN",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0059,
+    "capacity": 780,
+    "op_date": "2026-12-04"
+  },
+  {
+    "zone": "1",
+    "area_id": "A16",
+    "station_name": "SG THỦ ĐỨC",
+    "status": "Inbound",
+    "volume": 6,
+    "weight_ton": 0.05977,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "VT NGÃI GIAO",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.018,
+    "capacity": 780,
+    "op_date": "2026-12-03"
+  },
+  {
+    "zone": "2",
+    "area_id": "B15",
+    "station_name": "SG TÂN NHỰT",
+    "status": "Inbound",
+    "volume": 38,
+    "weight_ton": 0.33879,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "2",
+    "area_id": "B08",
+    "station_name": "SG CỦ CHI",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0227,
+    "capacity": 780,
+    "op_date": "2026-12-05"
   },
   {
     "zone": "2",
@@ -60,14 +1300,714 @@
     "op_date": "2026-12-06"
   },
   {
+    "zone": "3",
+    "area_id": "C07",
+    "station_name": "DC GIA ĐỊNH",
+    "status": "Inbound",
+    "volume": 20,
+    "weight_ton": 0.1502,
+    "capacity": 780,
+    "op_date": "2026-12-26"
+  },
+  {
+    "zone": "2",
+    "area_id": "B15",
+    "station_name": "SG TÂN NHỰT",
+    "status": "Inbound",
+    "volume": 5,
+    "weight_ton": 0.03315,
+    "capacity": 780,
+    "op_date": "2026-12-22"
+  },
+  {
     "zone": "1",
     "area_id": "A05",
     "station_name": "CTO SC",
     "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0165,
+    "capacity": 780,
+    "op_date": "2026-12-16"
+  },
+  {
+    "zone": "2",
+    "area_id": "B18",
+    "station_name": "SG HÓC MÔN",
+    "status": "Inbound",
+    "volume": 4,
+    "weight_ton": 0.03105,
+    "capacity": 780,
+    "op_date": "2026-12-04"
+  },
+  {
+    "zone": "1",
+    "area_id": "A06",
+    "station_name": "BN HUB",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0162,
+    "capacity": 1400,
+    "op_date": "2026-12-17"
+  },
+  {
+    "zone": "1",
+    "area_id": "A09",
+    "station_name": "VT VŨNG TÀU",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.018,
+    "capacity": 780,
+    "op_date": "2026-12-24"
+  },
+  {
+    "zone": "1",
+    "area_id": "A16",
+    "station_name": "SG THỦ ĐỨC",
+    "status": "Inbound",
+    "volume": 4,
+    "weight_ton": 0.04746,
+    "capacity": 780,
+    "op_date": "2026-12-22"
+  },
+  {
+    "zone": "2",
+    "area_id": "B07",
+    "station_name": "SG TÂN SƠN NHÌ",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.007,
+    "capacity": 780,
+    "op_date": "2026-12-16"
+  },
+  {
+    "zone": "2",
+    "area_id": "B19",
+    "station_name": "SG MINH XUÂN",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0059,
+    "capacity": 780,
+    "op_date": "2026-12-05"
+  },
+  {
+    "zone": "2",
+    "area_id": "B05",
+    "station_name": "SG PHÚ LÂM",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.01858,
+    "capacity": 780,
+    "op_date": "2026-12-14"
+  },
+  {
+    "zone": "3",
+    "area_id": "C15",
+    "station_name": "ST PHÚ LỢI",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.01698,
+    "capacity": 780,
+    "op_date": "2026-12-01"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "SG ĐẦM SEN",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.007,
+    "capacity": 780,
+    "op_date": "2026-12-24"
+  },
+  {
+    "zone": "3",
+    "area_id": "C12",
+    "station_name": "SG PHÚ NHUẬN",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.01,
+    "capacity": 780,
+    "op_date": "2026-12-08"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "SG BÌNH HƯNG",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.008,
+    "capacity": 780,
+    "op_date": "2026-12-18"
+  },
+  {
+    "zone": "3",
+    "area_id": "C10",
+    "station_name": "SG XUÂN HÒA",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0073,
+    "capacity": 780,
+    "op_date": "2026-12-22"
+  },
+  {
+    "zone": "1",
+    "area_id": "A06",
+    "station_name": "BN HUB",
+    "status": "Inbound",
+    "volume": 15,
+    "weight_ton": 0.2762,
+    "capacity": 1400,
+    "op_date": "2026-12-24"
+  },
+  {
+    "zone": "1",
+    "area_id": "A06",
+    "station_name": "BN HUB",
+    "status": "Inbound",
     "volume": 11,
-    "weight_ton": 0.23326,
+    "weight_ton": 0.10715,
+    "capacity": 1400,
+    "op_date": "2026-12-23"
+  },
+  {
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
+    "status": "Inbound",
+    "volume": 3,
+    "weight_ton": 0.03678,
+    "capacity": 780,
+    "op_date": "2026-12-16"
+  },
+  {
+    "zone": "2",
+    "area_id": "B14",
+    "station_name": "SG VĨNH LỘC",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.016,
+    "capacity": 780,
+    "op_date": "2026-12-17"
+  },
+  {
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.011,
+    "capacity": 780,
+    "op_date": "2026-12-06"
+  },
+  {
+    "zone": "2",
+    "area_id": "B15",
+    "station_name": "SG TÂN NHỰT",
+    "status": "Inbound",
+    "volume": 3,
+    "weight_ton": 0.0255,
+    "capacity": 780,
+    "op_date": "2026-12-21"
+  },
+  {
+    "zone": "3",
+    "area_id": "C07",
+    "station_name": "DC GIA ĐỊNH",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.05,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "2",
+    "area_id": "B20",
+    "station_name": "LA ĐỨC HÒA",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0215,
+    "capacity": 780,
+    "op_date": "2026-12-16"
+  },
+  {
+    "zone": "2",
+    "area_id": "B18",
+    "station_name": "SG HÓC MÔN",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.013,
+    "capacity": 780,
+    "op_date": "2026-12-07"
+  },
+  {
+    "zone": "2",
+    "area_id": "B07",
+    "station_name": "SG TÂN SƠN NHÌ",
+    "status": "Inbound",
+    "volume": 4,
+    "weight_ton": 0.32,
+    "capacity": 780,
+    "op_date": "2026-12-26"
+  },
+  {
+    "zone": "2",
+    "area_id": "B11",
+    "station_name": "SG AN PHÚ ĐÔNG",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.00217,
+    "capacity": 780,
+    "op_date": "2026-11-18"
+  },
+  {
+    "zone": "3",
+    "area_id": "C12",
+    "station_name": "SG PHÚ NHUẬN",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.01402,
+    "capacity": 780,
+    "op_date": "2026-12-04"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "SG HÒA HƯNG",
+    "status": "Inbound",
+    "volume": 11,
+    "weight_ton": 0.10943,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "3",
+    "area_id": "C07",
+    "station_name": "DC GIA ĐỊNH",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0135,
+    "capacity": 780,
+    "op_date": "2026-12-21"
+  },
+  {
+    "zone": "3",
+    "area_id": "C03",
+    "station_name": "SG BÌNH LỢI TRUNG",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.01,
+    "capacity": 780,
+    "op_date": "2026-12-07"
+  },
+  {
+    "zone": "1",
+    "area_id": "A05",
+    "station_name": "CTO SC",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.00508,
+    "capacity": 780,
+    "op_date": "2026-12-13"
+  },
+  {
+    "zone": "2",
+    "area_id": "B14",
+    "station_name": "SG VĨNH LỘC",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.009,
+    "capacity": 780,
+    "op_date": "2026-12-08"
+  },
+  {
+    "zone": "3",
+    "area_id": "C17",
+    "station_name": "BD ĐÔNG HÒA",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0055,
+    "capacity": 780,
+    "op_date": "2026-12-24"
+  },
+  {
+    "zone": "3",
+    "area_id": "C04",
+    "station_name": "SG BÌNH TRỊ ĐÔNG",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.00424,
+    "capacity": 780,
+    "op_date": "2026-12-01"
+  },
+  {
+    "zone": "3",
+    "area_id": "C17",
+    "station_name": "BD ĐÔNG HÒA",
+    "status": "Inbound",
+    "volume": 3,
+    "weight_ton": 0.0327,
+    "capacity": 780,
+    "op_date": "2026-12-21"
+  },
+  {
+    "zone": "1",
+    "area_id": "A06",
+    "station_name": "BN HUB",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.016,
+    "capacity": 1400,
+    "op_date": "2026-10-30"
+  },
+  {
+    "zone": "1",
+    "area_id": "A09",
+    "station_name": "VT VŨNG TÀU",
+    "status": "Inbound",
+    "volume": 28,
+    "weight_ton": 0.25568,
+    "capacity": 780,
+    "op_date": "2026-12-26"
+  },
+  {
+    "zone": "2",
+    "area_id": "B20",
+    "station_name": "LA ĐỨC HÒA",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.006,
+    "capacity": 780,
+    "op_date": "2026-12-11"
+  },
+  {
+    "zone": "3",
+    "area_id": "C10",
+    "station_name": "SG XUÂN HÒA",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.01945,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "1",
+    "area_id": "A18",
+    "station_name": "VL CHỢ LÁCH",
+    "status": "Inbound",
+    "volume": 5,
+    "weight_ton": 0.04065,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "CM CÀ MAU",
+    "status": "Inbound",
+    "volume": 5,
+    "weight_ton": 0.03517,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "2",
+    "area_id": "B05",
+    "station_name": "SG PHÚ LÂM",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.042,
+    "capacity": 780,
+    "op_date": "2026-12-04"
+  },
+  {
+    "zone": "5",
+    "area_id": "Z01",
+    "station_name": "DT TN",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.01303,
+    "capacity": 780,
+    "op_date": "2026-12-07"
+  },
+  {
+    "zone": "3",
+    "area_id": "C10",
+    "station_name": "SG XUÂN HÒA",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.03,
+    "capacity": 780,
+    "op_date": "2026-12-08"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "SG BÌNH HƯNG",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0062,
+    "capacity": 780,
+    "op_date": "2026-12-16"
+  },
+  {
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0054,
+    "capacity": 780,
+    "op_date": "2026-12-19"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "CT HƯNG THẠNH",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.04872,
+    "capacity": 780,
+    "op_date": "2026-12-22"
+  },
+  {
+    "zone": "1",
+    "area_id": "A12",
+    "station_name": "TG HÒA KHÁNH",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.012,
+    "capacity": 780,
+    "op_date": "2026-12-24"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "SG HÒA HƯNG",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0065,
+    "capacity": 780,
+    "op_date": "2026-12-24"
+  },
+  {
+    "zone": "3",
+    "area_id": "C04",
+    "station_name": "SG BÌNH TRỊ ĐÔNG",
+    "status": "Inbound",
+    "volume": 8,
+    "weight_ton": 0.07114,
     "capacity": 780,
     "op_date": "2026-12-23"
+  },
+  {
+    "zone": "1",
+    "area_id": "A05",
+    "station_name": "CTO SC",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0055,
+    "capacity": 780,
+    "op_date": "2026-12-09"
+  },
+  {
+    "zone": "1",
+    "area_id": "A06",
+    "station_name": "BN HUB",
+    "status": "Inbound",
+    "volume": 3,
+    "weight_ton": 0.02478,
+    "capacity": 1400,
+    "op_date": "2026-12-11"
+  },
+  {
+    "zone": "2",
+    "area_id": "B19",
+    "station_name": "SG MINH XUÂN",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0172,
+    "capacity": 780,
+    "op_date": "2026-12-09"
+  },
+  {
+    "zone": "3",
+    "area_id": "C17",
+    "station_name": "BD ĐÔNG HÒA",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.011,
+    "capacity": 780,
+    "op_date": "2026-12-09"
+  },
+  {
+    "zone": "2",
+    "area_id": "B10",
+    "station_name": "SG GÒ VẤP",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.00951,
+    "capacity": 780,
+    "op_date": "2026-12-06"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "CT HƯNG THẠNH",
+    "status": "Inbound",
+    "volume": 5,
+    "weight_ton": 0.10375,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
+    "status": "Inbound",
+    "volume": 4,
+    "weight_ton": 0.0597,
+    "capacity": 780,
+    "op_date": "2026-12-08"
+  },
+  {
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.00999,
+    "capacity": 780,
+    "op_date": "2026-12-07"
+  },
+  {
+    "zone": "2",
+    "area_id": "B09",
+    "station_name": "SG TÂN TẠO",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0207,
+    "capacity": 780,
+    "op_date": "2026-12-09"
+  },
+  {
+    "zone": "1",
+    "area_id": "A18",
+    "station_name": "VL CHỢ LÁCH",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.006,
+    "capacity": 780,
+    "op_date": "2026-12-23"
+  },
+  {
+    "zone": "3",
+    "area_id": "C10",
+    "station_name": "SG XUÂN HÒA",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.01,
+    "capacity": 780,
+    "op_date": "2026-12-14"
+  },
+  {
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.01168,
+    "capacity": 780,
+    "op_date": "2026-12-17"
+  },
+  {
+    "zone": "3",
+    "area_id": "C12",
+    "station_name": "SG PHÚ NHUẬN",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0053,
+    "capacity": 780,
+    "op_date": "2026-12-11"
+  },
+  {
+    "zone": "1",
+    "area_id": "A06",
+    "station_name": "BN HUB",
+    "status": "Inbound",
+    "volume": 7,
+    "weight_ton": 0.0451,
+    "capacity": 1400,
+    "op_date": "2026-12-22"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "SG BÌNH HƯNG",
+    "status": "Inbound",
+    "volume": 4,
+    "weight_ton": 0.02403,
+    "capacity": 780,
+    "op_date": "2026-12-23"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "SG HẠNH THÔNG",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.008,
+    "capacity": 780,
+    "op_date": "2026-12-10"
+  },
+  {
+    "zone": "2",
+    "area_id": "B18",
+    "station_name": "SG HÓC MÔN",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.006,
+    "capacity": 780,
+    "op_date": "2026-12-09"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "SG TÂN BÌNH CHÁNH",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.02502,
+    "capacity": 780,
+    "op_date": "2026-12-18"
+  },
+  {
+    "zone": "1",
+    "area_id": "A06",
+    "station_name": "BN HUB",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.03536,
+    "capacity": 1400,
+    "op_date": "2026-11-13"
+  },
+  {
+    "zone": "1",
+    "area_id": "A09",
+    "station_name": "VT VŨNG TÀU",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0215,
+    "capacity": 780,
+    "op_date": "2026-12-22"
+  },
+  {
+    "zone": "1",
+    "area_id": "A17",
+    "station_name": "TG TRUNG AN",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0065,
+    "capacity": 780,
+    "op_date": "2026-12-16"
   },
   {
     "zone": "1",
@@ -84,30 +2024,50 @@
     "area_id": "A05",
     "station_name": "CTO SC",
     "status": "Inbound",
-    "volume": 9,
-    "weight_ton": 0.06799,
+    "volume": 2,
+    "weight_ton": 0.0572,
     "capacity": 780,
-    "op_date": "2026-12-07"
+    "op_date": "2026-10-30"
   },
   {
-    "zone": "1",
-    "area_id": "A05",
-    "station_name": "CTO SC",
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
     "status": "Inbound",
-    "volume": 851,
-    "weight_ton": 8.38065,
+    "volume": 1,
+    "weight_ton": 0.04232,
+    "capacity": 780,
+    "op_date": "2026-11-07"
+  },
+  {
+    "zone": "2",
+    "area_id": "B19",
+    "station_name": "SG MINH XUÂN",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.03105,
     "capacity": 780,
     "op_date": "2026-12-25"
   },
   {
-    "zone": "5",
-    "area_id": "Z01",
-    "station_name": "DT TN",
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
     "status": "Inbound",
-    "volume": 19,
-    "weight_ton": 0.16357,
+    "volume": 4,
+    "weight_ton": 0.03229,
     "capacity": 780,
-    "op_date": "2026-12-09"
+    "op_date": "2026-12-15"
+  },
+  {
+    "zone": "2",
+    "area_id": "B03",
+    "station_name": "SG BÌNH TÂN",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0136,
+    "capacity": 780,
+    "op_date": "2026-12-26"
   },
   {
     "zone": "2",
@@ -120,6 +2080,26 @@
     "op_date": "2026-12-07"
   },
   {
+    "zone": "2",
+    "area_id": "B20",
+    "station_name": "LA ĐỨC HÒA",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.00517,
+    "capacity": 780,
+    "op_date": "2026-11-01"
+  },
+  {
+    "zone": "1",
+    "area_id": "A12",
+    "station_name": "TG HÒA KHÁNH",
+    "status": "Inbound",
+    "volume": 3,
+    "weight_ton": 0.06008,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
     "zone": "3",
     "area_id": "C01",
     "station_name": "SG TÂN QUY",
@@ -128,6 +2108,16 @@
     "weight_ton": 0.03,
     "capacity": 780,
     "op_date": "2026-12-15"
+  },
+  {
+    "zone": "1",
+    "area_id": "A16",
+    "station_name": "SG THỦ ĐỨC",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.05015,
+    "capacity": 780,
+    "op_date": "2026-12-06"
   },
   {
     "zone": "3",
@@ -140,14 +2130,34 @@
     "op_date": "2026-12-14"
   },
   {
-    "zone": "2",
-    "area_id": "B14",
-    "station_name": "SG VĨNH LỘC",
+    "zone": "3",
+    "area_id": "C16",
+    "station_name": "SG NHƠN ĐỨC",
     "status": "Inbound",
-    "volume": 91,
-    "weight_ton": 0.84597,
+    "volume": 2,
+    "weight_ton": 0.013,
     "capacity": 780,
-    "op_date": "2026-12-25"
+    "op_date": "2026-12-23"
+  },
+  {
+    "zone": "2",
+    "area_id": "B08",
+    "station_name": "SG CỦ CHI",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.03321,
+    "capacity": 780,
+    "op_date": "2026-12-23"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "SG BÌNH HƯNG",
+    "status": "Inbound",
+    "volume": 13,
+    "weight_ton": 0.15397,
+    "capacity": 780,
+    "op_date": "2026-12-22"
   },
   {
     "zone": "3",
@@ -160,44 +2170,34 @@
     "op_date": "2026-12-12"
   },
   {
-    "zone": "3",
-    "area_id": "C10",
-    "station_name": "SG XUÂN HÒA",
+    "zone": "1",
+    "area_id": "A09",
+    "station_name": "VT VŨNG TÀU",
     "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0073,
+    "volume": 5,
+    "weight_ton": 0.04135,
     "capacity": 780,
-    "op_date": "2026-12-22"
+    "op_date": "2026-12-25"
   },
   {
-    "zone": "5",
-    "area_id": "Z01",
-    "station_name": "DT TN",
+    "zone": "1",
+    "area_id": "A05",
+    "station_name": "CTO SC",
     "status": "Inbound",
-    "volume": 7,
-    "weight_ton": 0.06612,
+    "volume": 2,
+    "weight_ton": 0.0171,
     "capacity": 780,
-    "op_date": "2026-12-08"
-  },
-  {
-    "zone": "2",
-    "area_id": "B14",
-    "station_name": "SG VĨNH LỘC",
-    "status": "Inbound",
-    "volume": 30,
-    "weight_ton": 0.26921,
-    "capacity": 780,
-    "op_date": "2026-12-23"
+    "op_date": "2026-12-01"
   },
   {
     "zone": "3",
-    "area_id": "C01",
-    "station_name": "VT NGÃI GIAO",
+    "area_id": "C12",
+    "station_name": "SG PHÚ NHUẬN",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.0012,
+    "weight_ton": 0.00558,
     "capacity": 780,
-    "op_date": "2026-12-22"
+    "op_date": "2026-11-26"
   },
   {
     "zone": "3",
@@ -211,56 +2211,6 @@
   },
   {
     "zone": "2",
-    "area_id": "B15",
-    "station_name": "SG TÂN NHỰT",
-    "status": "Inbound",
-    "volume": 21,
-    "weight_ton": 0.17602,
-    "capacity": 780,
-    "op_date": "2026-12-23"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG LIÊN KHU",
-    "status": "Inbound",
-    "volume": 4,
-    "weight_ton": 0.1185,
-    "capacity": 780,
-    "op_date": "2026-12-17"
-  },
-  {
-    "zone": "1",
-    "area_id": "A05",
-    "station_name": "CTO SC",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.03182,
-    "capacity": 780,
-    "op_date": "2026-12-18"
-  },
-  {
-    "zone": "3",
-    "area_id": "C17",
-    "station_name": "BD ĐÔNG HÒA",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.02708,
-    "capacity": 780,
-    "op_date": "2026-11-09"
-  },
-  {
-    "zone": "2",
-    "area_id": "B11",
-    "station_name": "SG AN PHÚ ĐÔNG",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.00217,
-    "capacity": 780,
-    "op_date": "2026-11-18"
-  },
-  {
-    "zone": "2",
     "area_id": "B18",
     "station_name": "SG HÓC MÔN",
     "status": "Inbound",
@@ -268,76 +2218,6 @@
     "weight_ton": 0.0057,
     "capacity": 780,
     "op_date": "2026-12-05"
-  },
-  {
-    "zone": "1",
-    "area_id": "A18",
-    "station_name": "VL CHỢ LÁCH",
-    "status": "Inbound",
-    "volume": 32,
-    "weight_ton": 0.29132,
-    "capacity": 780,
-    "op_date": "2026-12-25"
-  },
-  {
-    "zone": "3",
-    "area_id": "C12",
-    "station_name": "SG PHÚ NHUẬN",
-    "status": "Inbound",
-    "volume": 181,
-    "weight_ton": 1.7336,
-    "capacity": 780,
-    "op_date": "2026-12-24"
-  },
-  {
-    "zone": "2",
-    "area_id": "B20",
-    "station_name": "LA ĐỨC HÒA",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0059,
-    "capacity": 780,
-    "op_date": "2026-12-21"
-  },
-  {
-    "zone": "2",
-    "area_id": "B07",
-    "station_name": "SG TÂN SƠN NHÌ",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.018,
-    "capacity": 780,
-    "op_date": "2026-12-17"
-  },
-  {
-    "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 144,
-    "weight_ton": 1.51729,
-    "capacity": 780,
-    "op_date": "2026-12-24"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG BÌNH HƯNG",
-    "status": "Inbound",
-    "volume": 113,
-    "weight_ton": 1.47512,
-    "capacity": 780,
-    "op_date": "2026-12-25"
-  },
-  {
-    "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 74,
-    "weight_ton": 0.85757,
-    "capacity": 780,
-    "op_date": "2026-12-23"
   },
   {
     "zone": "2",
@@ -350,54 +2230,14 @@
     "op_date": "2026-12-09"
   },
   {
-    "zone": "3",
-    "area_id": "C08",
-    "station_name": "TG GÒ CÔNG",
+    "zone": "2",
+    "area_id": "B03",
+    "station_name": "SG BÌNH TÂN",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.012,
+    "weight_ton": 0.006,
     "capacity": 780,
-    "op_date": "2026-12-21"
-  },
-  {
-    "zone": "2",
-    "area_id": "B19",
-    "station_name": "SG MINH XUÂN",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.00887,
-    "capacity": 780,
-    "op_date": "2026-11-12"
-  },
-  {
-    "zone": "1",
-    "area_id": "A05",
-    "station_name": "CTO SC",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0572,
-    "capacity": 780,
-    "op_date": "2026-10-30"
-  },
-  {
-    "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 170,
-    "weight_ton": 1.56982,
-    "capacity": 780,
-    "op_date": "2026-12-25"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG BÌNH HƯNG",
-    "status": "Inbound",
-    "volume": 119,
-    "weight_ton": 1.12967,
-    "capacity": 780,
-    "op_date": "2026-12-24"
+    "op_date": "2026-12-23"
   },
   {
     "zone": "3",
@@ -411,33 +2251,23 @@
   },
   {
     "zone": "3",
-    "area_id": "C04",
-    "station_name": "SG BÌNH TRỊ ĐÔNG",
+    "area_id": "C01",
+    "station_name": "SG TÂN BÌNH CHÁNH",
     "status": "Inbound",
-    "volume": 37,
-    "weight_ton": 0.33895,
+    "volume": 3,
+    "weight_ton": 0.03501,
     "capacity": 780,
-    "op_date": "2026-12-20"
+    "op_date": "2026-12-16"
   },
   {
-    "zone": "1",
-    "area_id": "A12",
-    "station_name": "TG HÒA KHÁNH",
+    "zone": "2",
+    "area_id": "B05",
+    "station_name": "SG PHÚ LÂM",
     "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.015,
+    "volume": 2,
+    "weight_ton": 0.01064,
     "capacity": 780,
-    "op_date": "2026-11-20"
-  },
-  {
-    "zone": "5",
-    "area_id": "Z01",
-    "station_name": "DT TN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0084,
-    "capacity": 780,
-    "op_date": "2026-12-17"
+    "op_date": "2026-12-23"
   },
   {
     "zone": "3",
@@ -451,91 +2281,31 @@
   },
   {
     "zone": "2",
-    "area_id": "B15",
-    "station_name": "SG TÂN NHỰT",
-    "status": "Inbound",
-    "volume": 79,
-    "weight_ton": 0.82458,
-    "capacity": 780,
-    "op_date": "2026-12-25"
-  },
-  {
-    "zone": "2",
     "area_id": "B16",
     "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 6,
-    "weight_ton": 0.0425,
-    "capacity": 780,
-    "op_date": "2026-12-05"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG BÌNH HƯNG",
-    "status": "Inbound",
-    "volume": 28,
-    "weight_ton": 0.32595,
-    "capacity": 780,
-    "op_date": "2026-12-22"
-  },
-  {
-    "zone": "1",
-    "area_id": "A09",
-    "station_name": "VT VŨNG TÀU",
-    "status": "Inbound",
-    "volume": 27,
-    "weight_ton": 0.18366,
-    "capacity": 780,
-    "op_date": "2026-12-25"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG BÌNH HƯNG",
-    "status": "Inbound",
-    "volume": 9,
-    "weight_ton": 0.0716,
-    "capacity": 780,
-    "op_date": "2026-12-21"
-  },
-  {
-    "zone": "1",
-    "area_id": "A16",
-    "station_name": "SG THỦ ĐỨC",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.011,
-    "capacity": 780,
-    "op_date": "2026-12-15"
-  },
-  {
-    "zone": "2",
-    "area_id": "B08",
-    "station_name": "SG CỦ CHI",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.00508,
+    "weight_ton": 0.0067,
     "capacity": 780,
-    "op_date": "2026-12-17"
+    "op_date": "2026-12-20"
   },
   {
     "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
+    "area_id": "B07",
+    "station_name": "SG TÂN SƠN NHÌ",
     "status": "Inbound",
     "volume": 4,
-    "weight_ton": 0.0597,
+    "weight_ton": 0.32,
     "capacity": 780,
-    "op_date": "2026-12-08"
+    "op_date": "2026-12-25"
   },
   {
     "zone": "3",
-    "area_id": "C07",
-    "station_name": "DC GIA ĐỊNH",
+    "area_id": "C08",
+    "station_name": "TG GÒ CÔNG",
     "status": "Inbound",
-    "volume": 18,
-    "weight_ton": 0.12752,
+    "volume": 2,
+    "weight_ton": 0.0277,
     "capacity": 780,
     "op_date": "2026-12-25"
   },
@@ -550,74 +2320,64 @@
     "op_date": "2026-12-09"
   },
   {
-    "zone": "2",
-    "area_id": "B19",
-    "station_name": "SG MINH XUÂN",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0161,
-    "capacity": 780,
-    "op_date": "2026-12-08"
-  },
-  {
     "zone": "3",
-    "area_id": "C04",
-    "station_name": "SG BÌNH TRỊ ĐÔNG",
+    "area_id": "C01",
+    "station_name": "CT NGÃ SÁU",
     "status": "Inbound",
-    "volume": 70,
-    "weight_ton": 1.22885,
+    "volume": 3,
+    "weight_ton": 0.04295,
     "capacity": 780,
     "op_date": "2026-12-25"
   },
   {
-    "zone": "2",
-    "area_id": "B14",
-    "station_name": "SG VĨNH LỘC",
+    "zone": "3",
+    "area_id": "C07",
+    "station_name": "DC GIA ĐỊNH",
     "status": "Inbound",
-    "volume": 15,
-    "weight_ton": 0.12778,
+    "volume": 1,
+    "weight_ton": 0.0115,
+    "capacity": 780,
+    "op_date": "2026-12-17"
+  },
+  {
+    "zone": "3",
+    "area_id": "C17",
+    "station_name": "BD ĐÔNG HÒA",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.00592,
     "capacity": 780,
     "op_date": "2026-12-22"
   },
   {
-    "zone": "2",
-    "area_id": "B14",
-    "station_name": "SG VĨNH LỘC",
+    "zone": "1",
+    "area_id": "A09",
+    "station_name": "VT VŨNG TÀU",
     "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.016,
-    "capacity": 780,
-    "op_date": "2026-12-17"
-  },
-  {
-    "zone": "2",
-    "area_id": "B19",
-    "station_name": "SG MINH XUÂN",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0121,
+    "volume": 1,
+    "weight_ton": 0.009,
     "capacity": 780,
     "op_date": "2026-12-23"
   },
   {
-    "zone": "1",
-    "area_id": "A05",
-    "station_name": "CTO SC",
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
     "status": "Inbound",
     "volume": 2,
-    "weight_ton": 0.0131,
+    "weight_ton": 0.02685,
     "capacity": 780,
-    "op_date": "2026-12-15"
+    "op_date": "2026-12-12"
   },
   {
-    "zone": "1",
-    "area_id": "A16",
-    "station_name": "SG THỦ ĐỨC",
+    "zone": "2",
+    "area_id": "B15",
+    "station_name": "SG TÂN NHỰT",
     "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0165,
+    "volume": 1,
+    "weight_ton": 0.0065,
     "capacity": 780,
-    "op_date": "2026-12-17"
+    "op_date": "2026-12-16"
   },
   {
     "zone": "3",
@@ -634,10 +2394,20 @@
     "area_id": "B14",
     "station_name": "SG VĨNH LỘC",
     "status": "Inbound",
-    "volume": 8,
-    "weight_ton": 0.04895,
+    "volume": 3,
+    "weight_ton": 0.0211,
     "capacity": 780,
-    "op_date": "2026-12-14"
+    "op_date": "2026-12-21"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "VT NGÃI GIAO",
+    "status": "Inbound",
+    "volume": 5,
+    "weight_ton": 0.0623,
+    "capacity": 780,
+    "op_date": "2026-12-26"
   },
   {
     "zone": "1",
@@ -645,59 +2415,19 @@
     "station_name": "TG TRUNG AN",
     "status": "Inbound",
     "volume": 2,
-    "weight_ton": 0.0209,
+    "weight_ton": 0.0255,
     "capacity": 780,
-    "op_date": "2026-12-13"
+    "op_date": "2026-12-23"
   },
   {
     "zone": "1",
     "area_id": "A06",
     "station_name": "BN HUB",
     "status": "Inbound",
-    "volume": 29,
-    "weight_ton": 0.23726,
+    "volume": 1,
+    "weight_ton": 0.018,
     "capacity": 1400,
-    "op_date": "2026-12-25"
-  },
-  {
-    "zone": "3",
-    "area_id": "C03",
-    "station_name": "SG BÌNH LỢI TRUNG",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0191,
-    "capacity": 780,
-    "op_date": "2026-12-14"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG HÒA HƯNG",
-    "status": "Inbound",
-    "volume": 46,
-    "weight_ton": 0.50686,
-    "capacity": 780,
-    "op_date": "2026-12-25"
-  },
-  {
-    "zone": "2",
-    "area_id": "B20",
-    "station_name": "LA ĐỨC HÒA",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0132,
-    "capacity": 780,
-    "op_date": "2026-12-12"
-  },
-  {
-    "zone": "1",
-    "area_id": "A05",
-    "station_name": "CTO SC",
-    "status": "Inbound",
-    "volume": 8,
-    "weight_ton": 0.06417,
-    "capacity": 780,
-    "op_date": "2026-12-21"
+    "op_date": "2026-11-14"
   },
   {
     "zone": "2",
@@ -710,54 +2440,14 @@
     "op_date": "2026-12-09"
   },
   {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "DC THUẬN GIAO",
+    "zone": "2",
+    "area_id": "B16",
+    "station_name": "SG BÀ ĐIỂM",
     "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0117,
+    "volume": 1,
+    "weight_ton": 0.008,
     "capacity": 780,
-    "op_date": "2026-12-05"
-  },
-  {
-    "zone": "1",
-    "area_id": "A12",
-    "station_name": "TG HÒA KHÁNH",
-    "status": "Inbound",
-    "volume": 26,
-    "weight_ton": 0.24233,
-    "capacity": 780,
-    "op_date": "2026-12-25"
-  },
-  {
-    "zone": "1",
-    "area_id": "A16",
-    "station_name": "SG THỦ ĐỨC",
-    "status": "Inbound",
-    "volume": 5,
-    "weight_ton": 0.05147,
-    "capacity": 780,
-    "op_date": "2026-12-25"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG HÒA HƯNG",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.038,
-    "capacity": 780,
-    "op_date": "2026-12-22"
-  },
-  {
-    "zone": "1",
-    "area_id": "A06",
-    "station_name": "BN HUB",
-    "status": "Inbound",
-    "volume": 22,
-    "weight_ton": 0.33303,
-    "capacity": 1400,
-    "op_date": "2026-12-24"
+    "op_date": "2026-12-11"
   },
   {
     "zone": "3",
@@ -780,56 +2470,6 @@
     "op_date": "2026-12-10"
   },
   {
-    "zone": "3",
-    "area_id": "C08",
-    "station_name": "TG GÒ CÔNG",
-    "status": "Inbound",
-    "volume": 43,
-    "weight_ton": 0.54228,
-    "capacity": 780,
-    "op_date": "2026-12-25"
-  },
-  {
-    "zone": "2",
-    "area_id": "B09",
-    "station_name": "SG TÂN TẠO",
-    "status": "Inbound",
-    "volume": 31,
-    "weight_ton": 0.26324,
-    "capacity": 780,
-    "op_date": "2026-12-25"
-  },
-  {
-    "zone": "2",
-    "area_id": "B15",
-    "station_name": "SG TÂN NHỰT",
-    "status": "Inbound",
-    "volume": 43,
-    "weight_ton": 0.33554,
-    "capacity": 780,
-    "op_date": "2026-12-24"
-  },
-  {
-    "zone": "1",
-    "area_id": "A06",
-    "station_name": "BN HUB",
-    "status": "Inbound",
-    "volume": 15,
-    "weight_ton": 0.15072,
-    "capacity": 1400,
-    "op_date": "2026-12-21"
-  },
-  {
-    "zone": "3",
-    "area_id": "C08",
-    "station_name": "TG GÒ CÔNG",
-    "status": "Inbound",
-    "volume": 8,
-    "weight_ton": 0.06635,
-    "capacity": 780,
-    "op_date": "2026-12-24"
-  },
-  {
     "zone": "2",
     "area_id": "B10",
     "station_name": "SG GÒ VẤP",
@@ -838,46 +2478,6 @@
     "weight_ton": 0.05,
     "capacity": 780,
     "op_date": "2026-12-08"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG BÌNH HƯNG",
-    "status": "Inbound",
-    "volume": 37,
-    "weight_ton": 0.34287,
-    "capacity": 780,
-    "op_date": "2026-12-23"
-  },
-  {
-    "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 21,
-    "weight_ton": 0.16717,
-    "capacity": 780,
-    "op_date": "2026-12-22"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG BÌNH HƯNG",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.008,
-    "capacity": 780,
-    "op_date": "2026-12-18"
-  },
-  {
-    "zone": "2",
-    "area_id": "B08",
-    "station_name": "SG CỦ CHI",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.03321,
-    "capacity": 780,
-    "op_date": "2026-12-23"
   },
   {
     "zone": "2",
@@ -901,43 +2501,23 @@
   },
   {
     "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG HẠNH THÔNG",
+    "area_id": "C05",
+    "station_name": "SG KHÁNH HỘI",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.0055,
-    "capacity": 780,
-    "op_date": "2026-12-17"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG TÂN BÌNH CHÁNH",
-    "status": "Inbound",
-    "volume": 15,
-    "weight_ton": 0.22734,
+    "weight_ton": 0.0221,
     "capacity": 780,
     "op_date": "2026-12-25"
   },
   {
     "zone": "1",
-    "area_id": "A16",
-    "station_name": "SG THỦ ĐỨC",
+    "area_id": "A06",
+    "station_name": "BN HUB",
     "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0432,
-    "capacity": 780,
-    "op_date": "2026-12-23"
-  },
-  {
-    "zone": "3",
-    "area_id": "C07",
-    "station_name": "DC GIA ĐỊNH",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0135,
-    "capacity": 780,
-    "op_date": "2026-12-21"
+    "volume": 1,
+    "weight_ton": 0.035,
+    "capacity": 1400,
+    "op_date": "2026-11-11"
   },
   {
     "zone": "3",
@@ -960,34 +2540,24 @@
     "op_date": "2026-12-07"
   },
   {
-    "zone": "2",
-    "area_id": "B08",
-    "station_name": "SG CỦ CHI",
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "SG LIÊN KHU",
     "status": "Inbound",
     "volume": 1,
     "weight_ton": 0.006,
     "capacity": 780,
-    "op_date": "2026-12-22"
+    "op_date": "2026-12-15"
   },
   {
     "zone": "3",
-    "area_id": "C16",
-    "station_name": "SG NHƠN ĐỨC",
+    "area_id": "C01",
+    "station_name": "SG LIÊN KHU",
     "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0065,
+    "volume": 4,
+    "weight_ton": 0.1185,
     "capacity": 780,
-    "op_date": "2026-12-21"
-  },
-  {
-    "zone": "1",
-    "area_id": "A05",
-    "station_name": "CTO SC",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.0275,
-    "capacity": 780,
-    "op_date": "2026-12-22"
+    "op_date": "2026-12-17"
   },
   {
     "zone": "1",
@@ -1000,44 +2570,24 @@
     "op_date": "2026-12-14"
   },
   {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "DC THUẬN GIAO",
+    "zone": "2",
+    "area_id": "B18",
+    "station_name": "SG HÓC MÔN",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.0064,
+    "weight_ton": 0.007,
     "capacity": 780,
-    "op_date": "2026-11-25"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "HCM HUB",
-    "status": "Inbound",
-    "volume": 4,
-    "weight_ton": 0.0455,
-    "capacity": 780,
-    "op_date": "2026-10-30"
+    "op_date": "2026-12-23"
   },
   {
     "zone": "2",
     "area_id": "B16",
     "station_name": "SG BÀ ĐIỂM",
     "status": "Inbound",
-    "volume": 9,
-    "weight_ton": 0.10447,
+    "volume": 1,
+    "weight_ton": 0.0074,
     "capacity": 780,
-    "op_date": "2026-12-21"
-  },
-  {
-    "zone": "1",
-    "area_id": "A06",
-    "station_name": "BN HUB",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.0294,
-    "capacity": 1400,
-    "op_date": "2026-12-16"
+    "op_date": "2026-12-18"
   },
   {
     "zone": "3",
@@ -1051,53 +2601,43 @@
   },
   {
     "zone": "3",
-    "area_id": "C01",
-    "station_name": "DN ĐÀ NẴNG",
+    "area_id": "C17",
+    "station_name": "BD ĐÔNG HÒA",
     "status": "Inbound",
-    "volume": 12,
-    "weight_ton": 0.20076,
+    "volume": 2,
+    "weight_ton": 0.02708,
     "capacity": 780,
-    "op_date": "2026-12-25"
+    "op_date": "2026-11-09"
+  },
+  {
+    "zone": "3",
+    "area_id": "C15",
+    "station_name": "ST PHÚ LỢI",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.02,
+    "capacity": 780,
+    "op_date": "2026-12-13"
   },
   {
     "zone": "1",
     "area_id": "A06",
     "station_name": "BN HUB",
     "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.03536,
+    "volume": 1,
+    "weight_ton": 0.007,
     "capacity": 1400,
-    "op_date": "2026-11-13"
+    "op_date": "2026-12-01"
   },
   {
-    "zone": "3",
-    "area_id": "C07",
-    "station_name": "DC GIA ĐỊNH",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.0225,
-    "capacity": 780,
-    "op_date": "2026-12-24"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG LIÊN KHU",
+    "zone": "1",
+    "area_id": "A06",
+    "station_name": "BN HUB",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.0115,
-    "capacity": 780,
-    "op_date": "2026-12-21"
-  },
-  {
-    "zone": "3",
-    "area_id": "C06",
-    "station_name": "BD DĨ AN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0058,
-    "capacity": 780,
-    "op_date": "2026-12-17"
+    "weight_ton": 0.01614,
+    "capacity": 1400,
+    "op_date": "2026-11-25"
   },
   {
     "zone": "2",
@@ -1111,93 +2651,23 @@
   },
   {
     "zone": "1",
-    "area_id": "A06",
-    "station_name": "BN HUB",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.04312,
-    "capacity": 1400,
-    "op_date": "2026-11-08"
-  },
-  {
-    "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 4,
-    "weight_ton": 0.03229,
-    "capacity": 780,
-    "op_date": "2026-12-15"
-  },
-  {
-    "zone": "2",
-    "area_id": "B15",
-    "station_name": "SG TÂN NHỰT",
+    "area_id": "A12",
+    "station_name": "TG HÒA KHÁNH",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.0065,
+    "weight_ton": 0.015,
     "capacity": 780,
-    "op_date": "2026-12-16"
-  },
-  {
-    "zone": "1",
-    "area_id": "A17",
-    "station_name": "TG TRUNG AN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0065,
-    "capacity": 780,
-    "op_date": "2026-12-16"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG TÂN BÌNH CHÁNH",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.03501,
-    "capacity": 780,
-    "op_date": "2026-12-16"
-  },
-  {
-    "zone": "1",
-    "area_id": "A06",
-    "station_name": "BN HUB",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.02478,
-    "capacity": 1400,
-    "op_date": "2026-12-11"
-  },
-  {
-    "zone": "1",
-    "area_id": "A16",
-    "station_name": "SG THỦ ĐỨC",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.05015,
-    "capacity": 780,
-    "op_date": "2026-12-06"
-  },
-  {
-    "zone": "1",
-    "area_id": "A16",
-    "station_name": "SG THỦ ĐỨC",
-    "status": "Inbound",
-    "volume": 4,
-    "weight_ton": 0.04746,
-    "capacity": 780,
-    "op_date": "2026-12-22"
+    "op_date": "2026-11-20"
   },
   {
     "zone": "2",
     "area_id": "B19",
     "station_name": "SG MINH XUÂN",
     "status": "Inbound",
-    "volume": 5,
-    "weight_ton": 0.03096,
+    "volume": 2,
+    "weight_ton": 0.0121,
     "capacity": 780,
-    "op_date": "2026-12-21"
+    "op_date": "2026-12-23"
   },
   {
     "zone": "2",
@@ -1205,639 +2675,29 @@
     "station_name": "SG TÂN HƯNG",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.04494,
-    "capacity": 780,
-    "op_date": "2026-12-24"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "CT HƯNG THẠNH",
-    "status": "Inbound",
-    "volume": 7,
-    "weight_ton": 0.08133,
-    "capacity": 780,
-    "op_date": "2026-12-24"
-  },
-  {
-    "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0067,
-    "capacity": 780,
-    "op_date": "2026-12-20"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG THẠNH LỘC",
-    "status": "Inbound",
-    "volume": 16,
-    "weight_ton": 0.1204,
-    "capacity": 780,
-    "op_date": "2026-12-25"
-  },
-  {
-    "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.04232,
-    "capacity": 780,
-    "op_date": "2026-11-07"
-  },
-  {
-    "zone": "1",
-    "area_id": "A06",
-    "station_name": "BN HUB",
-    "status": "Inbound",
-    "volume": 13,
-    "weight_ton": 0.11885,
-    "capacity": 1400,
-    "op_date": "2026-12-23"
-  },
-  {
-    "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 5,
-    "weight_ton": 0.1399,
-    "capacity": 780,
-    "op_date": "2026-12-14"
-  },
-  {
-    "zone": "1",
-    "area_id": "A17",
-    "station_name": "TG TRUNG AN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0065,
-    "capacity": 780,
-    "op_date": "2026-12-17"
-  },
-  {
-    "zone": "1",
-    "area_id": "A06",
-    "station_name": "BN HUB",
-    "status": "Inbound",
-    "volume": 5,
-    "weight_ton": 0.04091,
-    "capacity": 1400,
-    "op_date": "2026-12-18"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG LIÊN KHU",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.00714,
-    "capacity": 780,
-    "op_date": "2026-12-14"
-  },
-  {
-    "zone": "1",
-    "area_id": "A06",
-    "station_name": "BN HUB",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0342,
-    "capacity": 1400,
-    "op_date": "2026-12-17"
-  },
-  {
-    "zone": "2",
-    "area_id": "B15",
-    "station_name": "SG TÂN NHỰT",
-    "status": "Inbound",
-    "volume": 8,
-    "weight_ton": 0.04176,
-    "capacity": 780,
-    "op_date": "2026-12-22"
-  },
-  {
-    "zone": "2",
-    "area_id": "B09",
-    "station_name": "SG TÂN TẠO",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.0522,
-    "capacity": 780,
-    "op_date": "2026-12-22"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG THẠNH LỘC",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.04698,
-    "capacity": 780,
-    "op_date": "2026-12-24"
-  },
-  {
-    "zone": "2",
-    "area_id": "B14",
-    "station_name": "SG VĨNH LỘC",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.009,
-    "capacity": 780,
-    "op_date": "2026-12-08"
-  },
-  {
-    "zone": "2",
-    "area_id": "B01",
-    "station_name": "SG ĐÔNG HƯNG THUẬN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0064,
-    "capacity": 780,
-    "op_date": "2026-10-30"
-  },
-  {
-    "zone": "1",
-    "area_id": "A12",
-    "station_name": "TG HÒA KHÁNH",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0069,
-    "capacity": 780,
-    "op_date": "2026-12-11"
-  },
-  {
-    "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.03678,
+    "weight_ton": 0.0055,
     "capacity": 780,
     "op_date": "2026-12-16"
-  },
-  {
-    "zone": "3",
-    "area_id": "C08",
-    "station_name": "TG GÒ CÔNG",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.00563,
-    "capacity": 780,
-    "op_date": "2026-12-22"
-  },
-  {
-    "zone": "2",
-    "area_id": "B08",
-    "station_name": "SG CỦ CHI",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0227,
-    "capacity": 780,
-    "op_date": "2026-12-05"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG LONG THỚI",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.018,
-    "capacity": 780,
-    "op_date": "2026-12-24"
-  },
-  {
-    "zone": "1",
-    "area_id": "A06",
-    "station_name": "BN HUB",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0054,
-    "capacity": 1400,
-    "op_date": "2026-11-22"
-  },
-  {
-    "zone": "2",
-    "area_id": "B15",
-    "station_name": "SG TÂN NHỰT",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.0177,
-    "capacity": 780,
-    "op_date": "2026-12-14"
-  },
-  {
-    "zone": "2",
-    "area_id": "B15",
-    "station_name": "SG TÂN NHỰT",
-    "status": "Inbound",
-    "volume": 5,
-    "weight_ton": 0.041,
-    "capacity": 780,
-    "op_date": "2026-12-21"
-  },
-  {
-    "zone": "2",
-    "area_id": "B09",
-    "station_name": "SG TÂN TẠO",
-    "status": "Inbound",
-    "volume": 4,
-    "weight_ton": 0.024,
-    "capacity": 780,
-    "op_date": "2026-12-24"
-  },
-  {
-    "zone": "3",
-    "area_id": "C04",
-    "station_name": "SG BÌNH TRỊ ĐÔNG",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.014,
-    "capacity": 780,
-    "op_date": "2026-12-08"
-  },
-  {
-    "zone": "1",
-    "area_id": "A06",
-    "station_name": "BN HUB",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.007,
-    "capacity": 1400,
-    "op_date": "2026-12-15"
-  },
-  {
-    "zone": "1",
-    "area_id": "A06",
-    "station_name": "BN HUB",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.035,
-    "capacity": 1400,
-    "op_date": "2026-11-11"
-  },
-  {
-    "zone": "1",
-    "area_id": "A12",
-    "station_name": "TG HÒA KHÁNH",
-    "status": "Inbound",
-    "volume": 4,
-    "weight_ton": 0.0244,
-    "capacity": 780,
-    "op_date": "2026-12-24"
-  },
-  {
-    "zone": "1",
-    "area_id": "A06",
-    "station_name": "BN HUB",
-    "status": "Inbound",
-    "volume": 6,
-    "weight_ton": 0.0371,
-    "capacity": 1400,
-    "op_date": "2026-12-22"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "DC THUẬN GIAO",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.00833,
-    "capacity": 780,
-    "op_date": "2026-11-27"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG TÂN BÌNH CHÁNH",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.01991,
-    "capacity": 780,
-    "op_date": "2026-12-17"
-  },
-  {
-    "zone": "3",
-    "area_id": "C02",
-    "station_name": "TG CHỢ GẠO",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.007,
-    "capacity": 780,
-    "op_date": "2026-12-22"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG LONG THỚI",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.006,
-    "capacity": 780,
-    "op_date": "2026-12-23"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG ĐẦM SEN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.007,
-    "capacity": 780,
-    "op_date": "2026-12-24"
-  },
-  {
-    "zone": "2",
-    "area_id": "B18",
-    "station_name": "SG HÓC MÔN",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.013,
-    "capacity": 780,
-    "op_date": "2026-12-07"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG TÂN BÌNH CHÁNH",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0058,
-    "capacity": 780,
-    "op_date": "2026-12-21"
-  },
-  {
-    "zone": "1",
-    "area_id": "A06",
-    "station_name": "BN HUB",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.016,
-    "capacity": 1400,
-    "op_date": "2026-10-30"
-  },
-  {
-    "zone": "2",
-    "area_id": "B20",
-    "station_name": "LA ĐỨC HÒA",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0215,
-    "capacity": 780,
-    "op_date": "2026-12-16"
-  },
-  {
-    "zone": "2",
-    "area_id": "B05",
-    "station_name": "SG PHÚ LÂM",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.01064,
-    "capacity": 780,
-    "op_date": "2026-12-23"
-  },
-  {
-    "zone": "2",
-    "area_id": "B18",
-    "station_name": "SG HÓC MÔN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.007,
-    "capacity": 780,
-    "op_date": "2026-12-23"
-  },
-  {
-    "zone": "2",
-    "area_id": "B14",
-    "station_name": "SG VĨNH LỘC",
-    "status": "Inbound",
-    "volume": 6,
-    "weight_ton": 0.0495,
-    "capacity": 780,
-    "op_date": "2026-12-21"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "VT NGÃI GIAO",
-    "status": "Inbound",
-    "volume": 7,
-    "weight_ton": 0.04849,
-    "capacity": 780,
-    "op_date": "2026-12-25"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG TÂN THÔNG",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.006,
-    "capacity": 780,
-    "op_date": "2026-12-25"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "VL TÂN BÌNH MINH",
-    "status": "Inbound",
-    "volume": 7,
-    "weight_ton": 0.05746,
-    "capacity": 780,
-    "op_date": "2026-12-24"
-  },
-  {
-    "zone": "3",
-    "area_id": "C15",
-    "station_name": "ST PHÚ LỢI",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0177,
-    "capacity": 780,
-    "op_date": "2026-12-11"
-  },
-  {
-    "zone": "1",
-    "area_id": "A16",
-    "station_name": "SG THỦ ĐỨC",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.01808,
-    "capacity": 780,
-    "op_date": "2026-12-24"
   },
   {
     "zone": "3",
     "area_id": "C01",
     "station_name": "SG HÒA HƯNG",
     "status": "Inbound",
-    "volume": 8,
-    "weight_ton": 0.07134,
-    "capacity": 780,
-    "op_date": "2026-12-24"
-  },
-  {
-    "zone": "1",
-    "area_id": "A05",
-    "station_name": "CTO SC",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0079,
-    "capacity": 780,
-    "op_date": "2026-12-20"
-  },
-  {
-    "zone": "2",
-    "area_id": "B14",
-    "station_name": "SG VĨNH LỘC",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0253,
-    "capacity": 780,
-    "op_date": "2026-12-13"
-  },
-  {
-    "zone": "5",
-    "area_id": "Z01",
-    "station_name": "DT TN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.10424,
-    "capacity": 780,
-    "op_date": "2026-12-25"
-  },
-  {
-    "zone": "2",
-    "area_id": "B03",
-    "station_name": "SG BÌNH TÂN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.00696,
-    "capacity": 780,
-    "op_date": "2026-12-24"
-  },
-  {
-    "zone": "1",
-    "area_id": "A12",
-    "station_name": "TG HÒA KHÁNH",
-    "status": "Inbound",
     "volume": 2,
-    "weight_ton": 0.014,
-    "capacity": 780,
-    "op_date": "2026-12-22"
-  },
-  {
-    "zone": "3",
-    "area_id": "C04",
-    "station_name": "SG BÌNH TRỊ ĐÔNG",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.02929,
-    "capacity": 780,
-    "op_date": "2026-12-24"
-  },
-  {
-    "zone": "1",
-    "area_id": "A16",
-    "station_name": "SG THỦ ĐỨC",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.0417,
-    "capacity": 780,
-    "op_date": "2026-12-21"
-  },
-  {
-    "zone": "2",
-    "area_id": "B11",
-    "station_name": "SG AN PHÚ ĐÔNG",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0076,
-    "capacity": 780,
-    "op_date": "2026-12-13"
-  },
-  {
-    "zone": "2",
-    "area_id": "B09",
-    "station_name": "SG TÂN TẠO",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.06813,
-    "capacity": 780,
-    "op_date": "2026-12-21"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG TÂN QUY",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.048,
-    "capacity": 780,
-    "op_date": "2026-12-21"
-  },
-  {
-    "zone": "1",
-    "area_id": "A16",
-    "station_name": "SG THỦ ĐỨC",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.009,
+    "weight_ton": 0.01112,
     "capacity": 780,
     "op_date": "2026-12-16"
-  },
-  {
-    "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.008,
-    "capacity": 780,
-    "op_date": "2026-12-11"
-  },
-  {
-    "zone": "3",
-    "area_id": "C10",
-    "station_name": "SG XUÂN HÒA",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.045,
-    "capacity": 780,
-    "op_date": "2026-12-12"
-  },
-  {
-    "zone": "3",
-    "area_id": "C12",
-    "station_name": "SG PHÚ NHUẬN",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0218,
-    "capacity": 780,
-    "op_date": "2026-12-25"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG THẠNH LỘC",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.02976,
-    "capacity": 780,
-    "op_date": "2026-12-05"
   },
   {
     "zone": "3",
     "area_id": "C17",
     "station_name": "BD ĐÔNG HÒA",
     "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.0327,
+    "volume": 1,
+    "weight_ton": 0.0066,
     "capacity": 780,
-    "op_date": "2026-12-21"
+    "op_date": "2026-12-17"
   },
   {
     "zone": "2",
@@ -1850,184 +2710,44 @@
     "op_date": "2026-12-24"
   },
   {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG BÌNH HƯNG",
+    "zone": "1",
+    "area_id": "A05",
+    "station_name": "CTO SC",
     "status": "Inbound",
-    "volume": 40,
-    "weight_ton": 0.34288,
+    "volume": 2,
+    "weight_ton": 0.0131,
     "capacity": 780,
-    "op_date": "2026-11-26"
+    "op_date": "2026-12-15"
   },
   {
     "zone": "1",
-    "area_id": "A06",
-    "station_name": "BN HUB",
+    "area_id": "A12",
+    "station_name": "TG HÒA KHÁNH",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.00155,
-    "capacity": 1400,
-    "op_date": "2026-12-14"
+    "weight_ton": 0.0069,
+    "capacity": 780,
+    "op_date": "2026-12-11"
   },
   {
     "zone": "3",
-    "area_id": "C06",
-    "station_name": "BD DĨ AN",
+    "area_id": "C15",
+    "station_name": "ST PHÚ LỢI",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.007,
+    "weight_ton": 0.0177,
     "capacity": 780,
-    "op_date": "2026-12-09"
-  },
-  {
-    "zone": "5",
-    "area_id": "Z01",
-    "station_name": "DT TN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.017,
-    "capacity": 780,
-    "op_date": "2026-12-24"
-  },
-  {
-    "zone": "1",
-    "area_id": "A06",
-    "station_name": "BN HUB",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.031,
-    "capacity": 1400,
-    "op_date": "2026-12-08"
-  },
-  {
-    "zone": "2",
-    "area_id": "B11",
-    "station_name": "SG AN PHÚ ĐÔNG",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.007,
-    "capacity": 780,
-    "op_date": "2026-12-24"
+    "op_date": "2026-12-11"
   },
   {
     "zone": "2",
     "area_id": "B07",
     "station_name": "SG TÂN SƠN NHÌ",
     "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.007,
-    "capacity": 780,
-    "op_date": "2026-12-16"
-  },
-  {
-    "zone": "2",
-    "area_id": "B03",
-    "station_name": "SG BÌNH TÂN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.009,
-    "capacity": 780,
-    "op_date": "2026-12-25"
-  },
-  {
-    "zone": "1",
-    "area_id": "A12",
-    "station_name": "TG HÒA KHÁNH",
-    "status": "Inbound",
     "volume": 2,
-    "weight_ton": 0.02357,
-    "capacity": 780,
-    "op_date": "2026-12-21"
-  },
-  {
-    "zone": "3",
-    "area_id": "C12",
-    "station_name": "SG PHÚ NHUẬN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.00558,
-    "capacity": 780,
-    "op_date": "2026-11-26"
-  },
-  {
-    "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.02685,
-    "capacity": 780,
-    "op_date": "2026-12-12"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "CT NGÃ SÁU",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.02051,
-    "capacity": 780,
-    "op_date": "2026-12-24"
-  },
-  {
-    "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.01168,
+    "weight_ton": 0.018,
     "capacity": 780,
     "op_date": "2026-12-17"
-  },
-  {
-    "zone": "3",
-    "area_id": "C17",
-    "station_name": "BD ĐÔNG HÒA",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0075,
-    "capacity": 780,
-    "op_date": "2026-12-23"
-  },
-  {
-    "zone": "1",
-    "area_id": "A12",
-    "station_name": "TG HÒA KHÁNH",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.013,
-    "capacity": 780,
-    "op_date": "2026-12-23"
-  },
-  {
-    "zone": "1",
-    "area_id": "A09",
-    "station_name": "VT VŨNG TÀU",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.01708,
-    "capacity": 780,
-    "op_date": "2026-12-24"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG LIÊN KHU",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.006,
-    "capacity": 780,
-    "op_date": "2026-12-15"
-  },
-  {
-    "zone": "1",
-    "area_id": "A18",
-    "station_name": "VL CHỢ LÁCH",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.00548,
-    "capacity": 780,
-    "op_date": "2026-12-23"
   },
   {
     "zone": "1",
@@ -2035,49 +2755,39 @@
     "station_name": "BN HUB",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.021,
+    "weight_ton": 0.0064,
     "capacity": 1400,
-    "op_date": "2026-11-20"
+    "op_date": "2026-12-12"
   },
   {
     "zone": "3",
     "area_id": "C01",
-    "station_name": "SG TÂN BÌNH CHÁNH",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.06395,
-    "capacity": 780,
-    "op_date": "2026-12-24"
-  },
-  {
-    "zone": "1",
-    "area_id": "A17",
-    "station_name": "TG TRUNG AN",
+    "station_name": "SG HẠNH THÔNG",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.04,
+    "weight_ton": 0.0058,
     "capacity": 780,
-    "op_date": "2026-12-09"
+    "op_date": "2026-12-07"
   },
   {
     "zone": "3",
-    "area_id": "C10",
-    "station_name": "SG XUÂN HÒA",
+    "area_id": "C04",
+    "station_name": "SG BÌNH TRỊ ĐÔNG",
     "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.02344,
+    "volume": 1,
+    "weight_ton": 0.014,
     "capacity": 780,
-    "op_date": "2026-12-09"
+    "op_date": "2026-12-08"
   },
   {
     "zone": "2",
-    "area_id": "B20",
-    "station_name": "LA ĐỨC HÒA",
+    "area_id": "B08",
+    "station_name": "SG CỦ CHI",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.00517,
+    "weight_ton": 0.006,
     "capacity": 780,
-    "op_date": "2026-11-01"
+    "op_date": "2026-12-22"
   },
   {
     "zone": "2",
@@ -2091,33 +2801,73 @@
   },
   {
     "zone": "1",
-    "area_id": "A17",
-    "station_name": "TG TRUNG AN",
+    "area_id": "A05",
+    "station_name": "CTO SC",
     "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0255,
+    "volume": 3,
+    "weight_ton": 0.03182,
     "capacity": 780,
-    "op_date": "2026-12-23"
+    "op_date": "2026-12-18"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "DC THUẬN GIAO",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.00833,
+    "capacity": 780,
+    "op_date": "2026-11-27"
   },
   {
     "zone": "2",
-    "area_id": "B07",
-    "station_name": "SG TÂN SƠN NHÌ",
+    "area_id": "B01",
+    "station_name": "SG ĐÔNG HƯNG THUẬN",
     "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.01951,
+    "volume": 1,
+    "weight_ton": 0.0064,
     "capacity": 780,
-    "op_date": "2026-12-21"
+    "op_date": "2026-10-30"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "HCM HUB",
+    "status": "Inbound",
+    "volume": 4,
+    "weight_ton": 0.0455,
+    "capacity": 780,
+    "op_date": "2026-10-30"
   },
   {
     "zone": "1",
     "area_id": "A06",
     "station_name": "BN HUB",
     "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.018,
+    "volume": 3,
+    "weight_ton": 0.0289,
     "capacity": 1400,
-    "op_date": "2026-11-14"
+    "op_date": "2026-12-18"
+  },
+  {
+    "zone": "3",
+    "area_id": "C06",
+    "station_name": "BD DĨ AN",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0058,
+    "capacity": 780,
+    "op_date": "2026-12-17"
+  },
+  {
+    "zone": "2",
+    "area_id": "B14",
+    "station_name": "SG VĨNH LỘC",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0253,
+    "capacity": 780,
+    "op_date": "2026-12-13"
   },
   {
     "zone": "2",
@@ -2130,64 +2880,74 @@
     "op_date": "2026-12-17"
   },
   {
-    "zone": "2",
-    "area_id": "B10",
-    "station_name": "SG GÒ VẤP",
+    "zone": "1",
+    "area_id": "A16",
+    "station_name": "SG THỦ ĐỨC",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.0055,
+    "weight_ton": 0.009,
     "capacity": 780,
-    "op_date": "2026-12-04"
+    "op_date": "2026-12-16"
   },
   {
     "zone": "2",
-    "area_id": "B03",
-    "station_name": "SG BÌNH TÂN",
+    "area_id": "B14",
+    "station_name": "SG VĨNH LỘC",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.0082,
+    "weight_ton": 0.007,
     "capacity": 780,
-    "op_date": "2026-12-08"
-  },
-  {
-    "zone": "3",
-    "area_id": "C17",
-    "station_name": "BD ĐÔNG HÒA",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0055,
-    "capacity": 780,
-    "op_date": "2026-12-24"
+    "op_date": "2026-12-18"
   },
   {
     "zone": "1",
-    "area_id": "A18",
-    "station_name": "VL CHỢ LÁCH",
+    "area_id": "A05",
+    "station_name": "CTO SC",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.006,
+    "weight_ton": 0.01,
     "capacity": 780,
-    "op_date": "2026-12-24"
+    "op_date": "2026-12-22"
   },
   {
-    "zone": "3",
-    "area_id": "C05",
-    "station_name": "SG KHÁNH HỘI",
+    "zone": "2",
+    "area_id": "B11",
+    "station_name": "SG AN PHÚ ĐÔNG",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.0221,
+    "weight_ton": 0.0076,
     "capacity": 780,
-    "op_date": "2026-12-25"
+    "op_date": "2026-12-13"
   },
   {
     "zone": "3",
     "area_id": "C01",
-    "station_name": "SG HÒA HƯNG",
+    "station_name": "SG LIÊN KHU",
     "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.016,
+    "volume": 1,
+    "weight_ton": 0.0115,
     "capacity": 780,
-    "op_date": "2026-12-23"
+    "op_date": "2026-12-21"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "SG THẠNH LỘC",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.02976,
+    "capacity": 780,
+    "op_date": "2026-12-05"
+  },
+  {
+    "zone": "3",
+    "area_id": "C10",
+    "station_name": "SG XUÂN HÒA",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.045,
+    "capacity": 780,
+    "op_date": "2026-12-12"
   },
   {
     "zone": "3",
@@ -2195,9 +2955,19 @@
     "station_name": "SG TÂN BÌNH CHÁNH",
     "status": "Inbound",
     "volume": 2,
-    "weight_ton": 0.02502,
+    "weight_ton": 0.01991,
     "capacity": 780,
-    "op_date": "2026-12-18"
+    "op_date": "2026-12-17"
+  },
+  {
+    "zone": "1",
+    "area_id": "A06",
+    "station_name": "BN HUB",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.00155,
+    "capacity": 1400,
+    "op_date": "2026-12-14"
   },
   {
     "zone": "2",
@@ -2210,24 +2980,54 @@
     "op_date": "2026-12-24"
   },
   {
-    "zone": "3",
-    "area_id": "C07",
-    "station_name": "DC GIA ĐỊNH",
+    "zone": "2",
+    "area_id": "B11",
+    "station_name": "SG AN PHÚ ĐÔNG",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.0115,
+    "weight_ton": 0.012,
     "capacity": 780,
-    "op_date": "2026-12-17"
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "2",
+    "area_id": "B01",
+    "station_name": "SG ĐÔNG HƯNG THUẬN",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0124,
+    "capacity": 780,
+    "op_date": "2026-12-26"
+  },
+  {
+    "zone": "2",
+    "area_id": "B05",
+    "station_name": "SG PHÚ LÂM",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.01,
+    "capacity": 780,
+    "op_date": "2026-12-16"
   },
   {
     "zone": "3",
-    "area_id": "C17",
-    "station_name": "BD ĐÔNG HÒA",
+    "area_id": "C06",
+    "station_name": "BD DĨ AN",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.007,
+    "capacity": 780,
+    "op_date": "2026-12-09"
+  },
+  {
+    "zone": "2",
+    "area_id": "B10",
+    "station_name": "SG GÒ VẤP",
     "status": "Inbound",
     "volume": 1,
     "weight_ton": 0.0055,
     "capacity": 780,
-    "op_date": "2026-12-22"
+    "op_date": "2026-12-04"
   },
   {
     "zone": "1",
@@ -2235,69 +3035,29 @@
     "station_name": "BN HUB",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.007,
+    "weight_ton": 0.021,
     "capacity": 1400,
+    "op_date": "2026-11-20"
+  },
+  {
+    "zone": "3",
+    "area_id": "C12",
+    "station_name": "SG PHÚ NHUẬN",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0055,
+    "capacity": 780,
     "op_date": "2026-12-01"
   },
   {
     "zone": "2",
-    "area_id": "B07",
-    "station_name": "SG TÂN SƠN NHÌ",
+    "area_id": "B01",
+    "station_name": "SG ĐÔNG HƯNG THUẬN",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.0098,
+    "weight_ton": 0.07187,
     "capacity": 780,
-    "op_date": "2026-12-18"
-  },
-  {
-    "zone": "2",
-    "area_id": "B03",
-    "station_name": "SG BÌNH TÂN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.006,
-    "capacity": 780,
-    "op_date": "2026-12-23"
-  },
-  {
-    "zone": "2",
-    "area_id": "B03",
-    "station_name": "SG BÌNH TÂN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.006,
-    "capacity": 780,
-    "op_date": "2026-12-15"
-  },
-  {
-    "zone": "3",
-    "area_id": "C17",
-    "station_name": "BD ĐÔNG HÒA",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.202,
-    "capacity": 780,
-    "op_date": "2026-12-25"
-  },
-  {
-    "zone": "1",
-    "area_id": "A05",
-    "station_name": "CTO SC",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0165,
-    "capacity": 780,
-    "op_date": "2026-12-16"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "DC THUẬN GIAO",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.02076,
-    "capacity": 780,
-    "op_date": "2026-12-18"
+    "op_date": "2026-12-12"
   },
   {
     "zone": "2",
@@ -2311,33 +3071,203 @@
   },
   {
     "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0074,
-    "capacity": 780,
-    "op_date": "2026-12-18"
-  },
-  {
-    "zone": "2",
-    "area_id": "B14",
-    "station_name": "SG VĨNH LỘC",
+    "area_id": "B11",
+    "station_name": "SG AN PHÚ ĐÔNG",
     "status": "Inbound",
     "volume": 1,
     "weight_ton": 0.007,
     "capacity": 780,
-    "op_date": "2026-12-18"
+    "op_date": "2026-12-24"
+  },
+  {
+    "zone": "1",
+    "area_id": "A06",
+    "station_name": "BN HUB",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0485,
+    "capacity": 1400,
+    "op_date": "2026-11-30"
+  },
+  {
+    "zone": "1",
+    "area_id": "A12",
+    "station_name": "TG HÒA KHÁNH",
+    "status": "Inbound",
+    "volume": 3,
+    "weight_ton": 0.0219,
+    "capacity": 780,
+    "op_date": "2026-12-23"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "SG LIÊN KHU",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.00714,
+    "capacity": 780,
+    "op_date": "2026-12-14"
+  },
+  {
+    "zone": "1",
+    "area_id": "A05",
+    "station_name": "CTO SC",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0079,
+    "capacity": 780,
+    "op_date": "2026-12-20"
   },
   {
     "zone": "2",
-    "area_id": "B05",
-    "station_name": "SG PHÚ LÂM",
+    "area_id": "B11",
+    "station_name": "SG AN PHÚ ĐÔNG",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.01,
+    "weight_ton": 0.0015,
     "capacity": 780,
+    "op_date": "2026-12-14"
+  },
+  {
+    "zone": "1",
+    "area_id": "A06",
+    "station_name": "BN HUB",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0174,
+    "capacity": 1400,
     "op_date": "2026-12-16"
+  },
+  {
+    "zone": "1",
+    "area_id": "A17",
+    "station_name": "TG TRUNG AN",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.04,
+    "capacity": 780,
+    "op_date": "2026-12-09"
+  },
+  {
+    "zone": "1",
+    "area_id": "A06",
+    "station_name": "BN HUB",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0054,
+    "capacity": 1400,
+    "op_date": "2026-11-22"
+  },
+  {
+    "zone": "2",
+    "area_id": "B08",
+    "station_name": "SG CỦ CHI",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.00508,
+    "capacity": 780,
+    "op_date": "2026-12-17"
+  },
+  {
+    "zone": "1",
+    "area_id": "A06",
+    "station_name": "BN HUB",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.031,
+    "capacity": 1400,
+    "op_date": "2026-12-08"
+  },
+  {
+    "zone": "3",
+    "area_id": "C04",
+    "station_name": "SG BÌNH TRỊ ĐÔNG",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.009,
+    "capacity": 780,
+    "op_date": "2026-12-22"
+  },
+  {
+    "zone": "2",
+    "area_id": "B03",
+    "station_name": "SG BÌNH TÂN",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0082,
+    "capacity": 780,
+    "op_date": "2026-12-08"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "DC THUẬN GIAO",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.009,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "3",
+    "area_id": "C07",
+    "station_name": "DC GIA ĐỊNH",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.043,
+    "capacity": 780,
+    "op_date": "2026-12-19"
+  },
+  {
+    "zone": "2",
+    "area_id": "B07",
+    "station_name": "SG TÂN SƠN NHÌ",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.009,
+    "capacity": 780,
+    "op_date": "2026-12-09"
+  },
+  {
+    "zone": "2",
+    "area_id": "B11",
+    "station_name": "SG AN PHÚ ĐÔNG",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0053,
+    "capacity": 780,
+    "op_date": "2026-12-19"
+  },
+  {
+    "zone": "2",
+    "area_id": "B19",
+    "station_name": "SG MINH XUÂN",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.00887,
+    "capacity": 780,
+    "op_date": "2026-11-12"
+  },
+  {
+    "zone": "2",
+    "area_id": "B03",
+    "station_name": "SG BÌNH TÂN",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.006,
+    "capacity": 780,
+    "op_date": "2026-12-15"
+  },
+  {
+    "zone": "2",
+    "area_id": "B07",
+    "station_name": "SG TÂN SƠN NHÌ",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0098,
+    "capacity": 780,
+    "op_date": "2026-12-18"
   },
   {
     "zone": "2",
@@ -2345,9 +3275,149 @@
     "station_name": "SG TÂN HƯNG",
     "status": "Inbound",
     "volume": 1,
-    "weight_ton": 0.008,
+    "weight_ton": 0.007,
+    "capacity": 780,
+    "op_date": "2026-12-26"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "SG TÂN BÌNH CHÁNH",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0058,
     "capacity": 780,
     "op_date": "2026-12-21"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "CT VĨNH THẠNH",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.0068,
+    "capacity": 780,
+    "op_date": "2026-12-25"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "DC THUẬN GIAO",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.02076,
+    "capacity": 780,
+    "op_date": "2026-12-18"
+  },
+  {
+    "zone": "3",
+    "area_id": "C17",
+    "station_name": "BD ĐÔNG HÒA",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.07772,
+    "capacity": 780,
+    "op_date": "2026-12-26"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "DC THUẬN GIAO",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.012,
+    "capacity": 780,
+    "op_date": "2026-12-13"
+  },
+  {
+    "zone": "1",
+    "area_id": "A06",
+    "station_name": "BN HUB",
+    "status": "Inbound",
+    "volume": 2,
+    "weight_ton": 0.007,
+    "capacity": 1400,
+    "op_date": "2026-12-15"
+  },
+  {
+    "zone": "3",
+    "area_id": "C02",
+    "station_name": "TG CHỢ GẠO",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.007,
+    "capacity": 780,
+    "op_date": "2026-12-22"
+  },
+  {
+    "zone": "3",
+    "area_id": "C16",
+    "station_name": "SG NHƠN ĐỨC",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.01,
+    "capacity": 780,
+    "op_date": "2026-12-24"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "CT NGÃ SÁU",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0057,
+    "capacity": 780,
+    "op_date": "2026-12-24"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "VT NGÃI GIAO",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.00042,
+    "capacity": 780,
+    "op_date": "2026-12-23"
+  },
+  {
+    "zone": "1",
+    "area_id": "A05",
+    "station_name": "CTO SC",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.011,
+    "capacity": 780,
+    "op_date": "2026-12-19"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "SG BÌNH HƯNG",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0061,
+    "capacity": 780,
+    "op_date": "2026-12-21"
+  },
+  {
+    "zone": "3",
+    "area_id": "C16",
+    "station_name": "SG NHƠN ĐỨC",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.011,
+    "capacity": 780,
+    "op_date": "2026-12-16"
+  },
+  {
+    "zone": "3",
+    "area_id": "C10",
+    "station_name": "SG XUÂN HÒA",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.00924,
+    "capacity": 780,
+    "op_date": "2026-12-26"
   },
   {
     "zone": "2",
@@ -2360,54 +3430,44 @@
     "op_date": "2026-12-15"
   },
   {
-    "zone": "2",
-    "area_id": "B02",
-    "station_name": "SG TÂN HƯNG",
+    "zone": "5",
+    "area_id": "Z01",
+    "station_name": "DT TN",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0066,
+    "capacity": 780,
+    "op_date": "2026-12-16"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "SG HẠNH THÔNG",
     "status": "Inbound",
     "volume": 1,
     "weight_ton": 0.0055,
     "capacity": 780,
-    "op_date": "2026-12-16"
-  },
-  {
-    "zone": "3",
-    "area_id": "C07",
-    "station_name": "DC GIA ĐỊNH",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.012,
-    "capacity": 780,
-    "op_date": "2026-12-22"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG TÂN BÌNH CHÁNH",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0082,
-    "capacity": 780,
-    "op_date": "2026-12-23"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG HÒA HƯNG",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.01112,
-    "capacity": 780,
-    "op_date": "2026-12-16"
+    "op_date": "2026-12-17"
   },
   {
     "zone": "1",
-    "area_id": "A05",
-    "station_name": "CTO SC",
+    "area_id": "A16",
+    "station_name": "SG THỦ ĐỨC",
     "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0171,
+    "volume": 1,
+    "weight_ton": 0.001,
     "capacity": 780,
-    "op_date": "2026-12-01"
+    "op_date": "2026-12-24"
+  },
+  {
+    "zone": "3",
+    "area_id": "C16",
+    "station_name": "SG NHƠN ĐỨC",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0005,
+    "capacity": 780,
+    "op_date": "2026-12-22"
   },
   {
     "zone": "3",
@@ -2418,6 +3478,16 @@
     "weight_ton": 0.0063,
     "capacity": 780,
     "op_date": "2026-11-24"
+  },
+  {
+    "zone": "3",
+    "area_id": "C01",
+    "station_name": "DC THUẬN GIAO",
+    "status": "Inbound",
+    "volume": 1,
+    "weight_ton": 0.0064,
+    "capacity": 780,
+    "op_date": "2026-11-25"
   },
   {
     "zone": "3",
@@ -2540,26 +3610,6 @@
     "op_date": "2026-11-26"
   },
   {
-    "zone": "1",
-    "area_id": "A05",
-    "station_name": "CTO SC",
-    "status": "Inbound",
-    "volume": 8,
-    "weight_ton": 0.22706,
-    "capacity": 780,
-    "op_date": "2026-12-04"
-  },
-  {
-    "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 8,
-    "weight_ton": 0.05454,
-    "capacity": 780,
-    "op_date": "2026-11-27"
-  },
-  {
     "zone": "3",
     "area_id": "C01",
     "station_name": "VN BD SALE",
@@ -2568,16 +3618,6 @@
     "weight_ton": 0.0098,
     "capacity": 780,
     "op_date": "2026-11-06"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG BÌNH HƯNG",
-    "status": "Inbound",
-    "volume": 21,
-    "weight_ton": 0.16472,
-    "capacity": 780,
-    "op_date": "2026-11-27"
   },
   {
     "zone": "2",
@@ -2621,16 +3661,6 @@
   },
   {
     "zone": "1",
-    "area_id": "A05",
-    "station_name": "CTO SC",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.0356,
-    "capacity": 780,
-    "op_date": "2026-12-05"
-  },
-  {
-    "zone": "1",
     "area_id": "A06",
     "station_name": "BN HUB",
     "status": "Inbound",
@@ -2648,16 +3678,6 @@
     "weight_ton": 0.011,
     "capacity": 780,
     "op_date": "2026-12-03"
-  },
-  {
-    "zone": "1",
-    "area_id": "A05",
-    "station_name": "CTO SC",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.0358,
-    "capacity": 780,
-    "op_date": "2026-12-02"
   },
   {
     "zone": "1",
@@ -2670,86 +3690,6 @@
     "op_date": "2026-11-16"
   },
   {
-    "zone": "1",
-    "area_id": "A05",
-    "station_name": "CTO SC",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.02648,
-    "capacity": 780,
-    "op_date": "2026-12-03"
-  },
-  {
-    "zone": "2",
-    "area_id": "B18",
-    "station_name": "SG HÓC MÔN",
-    "status": "Inbound",
-    "volume": 4,
-    "weight_ton": 0.03105,
-    "capacity": 780,
-    "op_date": "2026-12-04"
-  },
-  {
-    "zone": "3",
-    "area_id": "C10",
-    "station_name": "SG XUÂN HÒA",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.03649,
-    "capacity": 780,
-    "op_date": "2026-12-01"
-  },
-  {
-    "zone": "2",
-    "area_id": "B03",
-    "station_name": "SG BÌNH TÂN",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.031,
-    "capacity": 780,
-    "op_date": "2026-12-04"
-  },
-  {
-    "zone": "3",
-    "area_id": "C17",
-    "station_name": "BD ĐÔNG HÒA",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.059,
-    "capacity": 780,
-    "op_date": "2026-12-11"
-  },
-  {
-    "zone": "2",
-    "area_id": "B20",
-    "station_name": "LA ĐỨC HÒA",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.024,
-    "capacity": 780,
-    "op_date": "2026-12-04"
-  },
-  {
-    "zone": "2",
-    "area_id": "B03",
-    "station_name": "SG BÌNH TÂN",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.01902,
-    "capacity": 780,
-    "op_date": "2026-11-28"
-  },
-  {
-    "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0155,
-    "capacity": 780,
-    "op_date": "2026-11-28"
-  },
-  {
     "zone": "2",
     "area_id": "B05",
     "station_name": "SG PHÚ LÂM",
@@ -2758,775 +3698,5 @@
     "weight_ton": 0.012,
     "capacity": 780,
     "op_date": "2026-11-26"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "BT ĐỒNG KHỞI",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.007,
-    "capacity": 780,
-    "op_date": "2026-11-30"
-  },
-  {
-    "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.01826,
-    "capacity": 780,
-    "op_date": "2026-11-30"
-  },
-  {
-    "zone": "1",
-    "area_id": "A16",
-    "station_name": "SG THỦ ĐỨC",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.00936,
-    "capacity": 780,
-    "op_date": "2026-12-09"
-  },
-  {
-    "zone": "3",
-    "area_id": "C10",
-    "station_name": "SG XUÂN HÒA",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.00667,
-    "capacity": 780,
-    "op_date": "2026-12-03"
-  },
-  {
-    "zone": "2",
-    "area_id": "B15",
-    "station_name": "SG TÂN NHỰT",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.0207,
-    "capacity": 780,
-    "op_date": "2026-11-30"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "HCM HUB",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0095,
-    "capacity": 780,
-    "op_date": "2026-11-03"
-  },
-  {
-    "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.01328,
-    "capacity": 780,
-    "op_date": "2026-11-26"
-  },
-  {
-    "zone": "1",
-    "area_id": "A18",
-    "station_name": "VL CHỢ LÁCH",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.008,
-    "capacity": 780,
-    "op_date": "2026-12-03"
-  },
-  {
-    "zone": "2",
-    "area_id": "B07",
-    "station_name": "SG TÂN SƠN NHÌ",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.01717,
-    "capacity": 780,
-    "op_date": "2026-11-27"
-  },
-  {
-    "zone": "3",
-    "area_id": "C17",
-    "station_name": "BD ĐÔNG HÒA",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0095,
-    "capacity": 780,
-    "op_date": "2026-11-27"
-  },
-  {
-    "zone": "3",
-    "area_id": "C08",
-    "station_name": "TG GÒ CÔNG",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0475,
-    "capacity": 780,
-    "op_date": "2026-12-07"
-  },
-  {
-    "zone": "2",
-    "area_id": "B14",
-    "station_name": "SG VĨNH LỘC",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.075,
-    "capacity": 780,
-    "op_date": "2026-11-30"
-  },
-  {
-    "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 6,
-    "weight_ton": 0.06391,
-    "capacity": 780,
-    "op_date": "2026-12-01"
-  },
-  {
-    "zone": "2",
-    "area_id": "B08",
-    "station_name": "SG CỦ CHI",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0127,
-    "capacity": 780,
-    "op_date": "2026-12-07"
-  },
-  {
-    "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 3,
-    "weight_ton": 0.0186,
-    "capacity": 780,
-    "op_date": "2026-11-29"
-  },
-  {
-    "zone": "2",
-    "area_id": "B14",
-    "station_name": "SG VĨNH LỘC",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.01,
-    "capacity": 780,
-    "op_date": "2026-11-27"
-  },
-  {
-    "zone": "2",
-    "area_id": "B15",
-    "station_name": "SG TÂN NHỰT",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0158,
-    "capacity": 780,
-    "op_date": "2026-12-09"
-  },
-  {
-    "zone": "2",
-    "area_id": "B11",
-    "station_name": "SG AN PHÚ ĐÔNG",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0059,
-    "capacity": 780,
-    "op_date": "2026-12-01"
-  },
-  {
-    "zone": "2",
-    "area_id": "B15",
-    "station_name": "SG TÂN NHỰT",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0052,
-    "capacity": 780,
-    "op_date": "2026-11-29"
-  },
-  {
-    "zone": "2",
-    "area_id": "B19",
-    "station_name": "SG MINH XUÂN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.007,
-    "capacity": 780,
-    "op_date": "2026-11-26"
-  },
-  {
-    "zone": "2",
-    "area_id": "B07",
-    "station_name": "SG TÂN SƠN NHÌ",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.04361,
-    "capacity": 780,
-    "op_date": "2026-11-30"
-  },
-  {
-    "zone": "1",
-    "area_id": "A05",
-    "station_name": "CTO SC",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.006,
-    "capacity": 780,
-    "op_date": "2026-11-28"
-  },
-  {
-    "zone": "3",
-    "area_id": "C10",
-    "station_name": "SG XUÂN HÒA",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.04551,
-    "capacity": 780,
-    "op_date": "2026-12-04"
-  },
-  {
-    "zone": "3",
-    "area_id": "C07",
-    "station_name": "DC GIA ĐỊNH",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.006,
-    "capacity": 780,
-    "op_date": "2026-12-03"
-  },
-  {
-    "zone": "3",
-    "area_id": "C03",
-    "station_name": "SG BÌNH LỢI TRUNG",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0059,
-    "capacity": 780,
-    "op_date": "2026-12-01"
-  },
-  {
-    "zone": "2",
-    "area_id": "B10",
-    "station_name": "SG GÒ VẤP",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.00512,
-    "capacity": 780,
-    "op_date": "2026-12-01"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "DC THUẬN GIAO",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.012,
-    "capacity": 780,
-    "op_date": "2026-12-04"
-  },
-  {
-    "zone": "5",
-    "area_id": "Z01",
-    "station_name": "DT TN",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0354,
-    "capacity": 780,
-    "op_date": "2026-12-11"
-  },
-  {
-    "zone": "3",
-    "area_id": "C10",
-    "station_name": "SG XUÂN HÒA",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0198,
-    "capacity": 780,
-    "op_date": "2026-11-30"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "VL TÂN BÌNH MINH",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0053,
-    "capacity": 780,
-    "op_date": "2026-11-27"
-  },
-  {
-    "zone": "2",
-    "area_id": "B15",
-    "station_name": "SG TÂN NHỰT",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0194,
-    "capacity": 780,
-    "op_date": "2026-12-04"
-  },
-  {
-    "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.039,
-    "capacity": 780,
-    "op_date": "2026-12-03"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG BÌNH HƯNG",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0062,
-    "capacity": 780,
-    "op_date": "2026-12-16"
-  },
-  {
-    "zone": "2",
-    "area_id": "B15",
-    "station_name": "SG TÂN NHỰT",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0065,
-    "capacity": 780,
-    "op_date": "2026-12-01"
-  },
-  {
-    "zone": "2",
-    "area_id": "B14",
-    "station_name": "SG VĨNH LỘC",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.006,
-    "capacity": 780,
-    "op_date": "2026-12-04"
-  },
-  {
-    "zone": "3",
-    "area_id": "C12",
-    "station_name": "SG PHÚ NHUẬN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0055,
-    "capacity": 780,
-    "op_date": "2026-12-01"
-  },
-  {
-    "zone": "1",
-    "area_id": "A16",
-    "station_name": "SG THỦ ĐỨC",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0051,
-    "capacity": 780,
-    "op_date": "2026-11-30"
-  },
-  {
-    "zone": "2",
-    "area_id": "B05",
-    "station_name": "SG PHÚ LÂM",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.01102,
-    "capacity": 780,
-    "op_date": "2026-12-05"
-  },
-  {
-    "zone": "1",
-    "area_id": "A17",
-    "station_name": "TG TRUNG AN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0059,
-    "capacity": 780,
-    "op_date": "2026-12-04"
-  },
-  {
-    "zone": "3",
-    "area_id": "C15",
-    "station_name": "ST PHÚ LỢI",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.02,
-    "capacity": 780,
-    "op_date": "2026-12-13"
-  },
-  {
-    "zone": "2",
-    "area_id": "B19",
-    "station_name": "SG MINH XUÂN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0059,
-    "capacity": 780,
-    "op_date": "2026-12-05"
-  },
-  {
-    "zone": "2",
-    "area_id": "B05",
-    "station_name": "SG PHÚ LÂM",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.01858,
-    "capacity": 780,
-    "op_date": "2026-12-14"
-  },
-  {
-    "zone": "3",
-    "area_id": "C15",
-    "station_name": "ST PHÚ LỢI",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.01698,
-    "capacity": 780,
-    "op_date": "2026-12-01"
-  },
-  {
-    "zone": "3",
-    "area_id": "C12",
-    "station_name": "SG PHÚ NHUẬN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.01,
-    "capacity": 780,
-    "op_date": "2026-12-08"
-  },
-  {
-    "zone": "3",
-    "area_id": "C16",
-    "station_name": "SG NHƠN ĐỨC",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.011,
-    "capacity": 780,
-    "op_date": "2026-12-16"
-  },
-  {
-    "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.011,
-    "capacity": 780,
-    "op_date": "2026-12-06"
-  },
-  {
-    "zone": "3",
-    "area_id": "C17",
-    "station_name": "BD ĐÔNG HÒA",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0066,
-    "capacity": 780,
-    "op_date": "2026-12-17"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "CT HƯNG THẠNH",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.05732,
-    "capacity": 780,
-    "op_date": "2026-12-22"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG HẠNH THÔNG",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0025,
-    "capacity": 780,
-    "op_date": "2026-12-22"
-  },
-  {
-    "zone": "3",
-    "area_id": "C12",
-    "station_name": "SG PHÚ NHUẬN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.01402,
-    "capacity": 780,
-    "op_date": "2026-12-04"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG HẠNH THÔNG",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0058,
-    "capacity": 780,
-    "op_date": "2026-12-07"
-  },
-  {
-    "zone": "3",
-    "area_id": "C03",
-    "station_name": "SG BÌNH LỢI TRUNG",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.01,
-    "capacity": 780,
-    "op_date": "2026-12-07"
-  },
-  {
-    "zone": "1",
-    "area_id": "A05",
-    "station_name": "CTO SC",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.00508,
-    "capacity": 780,
-    "op_date": "2026-12-13"
-  },
-  {
-    "zone": "3",
-    "area_id": "C04",
-    "station_name": "SG BÌNH TRỊ ĐÔNG",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.00424,
-    "capacity": 780,
-    "op_date": "2026-12-01"
-  },
-  {
-    "zone": "2",
-    "area_id": "B20",
-    "station_name": "LA ĐỨC HÒA",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.006,
-    "capacity": 780,
-    "op_date": "2026-12-11"
-  },
-  {
-    "zone": "2",
-    "area_id": "B05",
-    "station_name": "SG PHÚ LÂM",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.042,
-    "capacity": 780,
-    "op_date": "2026-12-04"
-  },
-  {
-    "zone": "1",
-    "area_id": "A06",
-    "station_name": "BN HUB",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.01614,
-    "capacity": 1400,
-    "op_date": "2026-11-25"
-  },
-  {
-    "zone": "5",
-    "area_id": "Z01",
-    "station_name": "DT TN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.01303,
-    "capacity": 780,
-    "op_date": "2026-12-07"
-  },
-  {
-    "zone": "3",
-    "area_id": "C10",
-    "station_name": "SG XUÂN HÒA",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.03,
-    "capacity": 780,
-    "op_date": "2026-12-08"
-  },
-  {
-    "zone": "1",
-    "area_id": "A05",
-    "station_name": "CTO SC",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0055,
-    "capacity": 780,
-    "op_date": "2026-12-09"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "VT NGÃI GIAO",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.018,
-    "capacity": 780,
-    "op_date": "2026-12-03"
-  },
-  {
-    "zone": "2",
-    "area_id": "B19",
-    "station_name": "SG MINH XUÂN",
-    "status": "Inbound",
-    "volume": 2,
-    "weight_ton": 0.0172,
-    "capacity": 780,
-    "op_date": "2026-12-09"
-  },
-  {
-    "zone": "3",
-    "area_id": "C17",
-    "station_name": "BD ĐÔNG HÒA",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.011,
-    "capacity": 780,
-    "op_date": "2026-12-09"
-  },
-  {
-    "zone": "2",
-    "area_id": "B10",
-    "station_name": "SG GÒ VẤP",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.00951,
-    "capacity": 780,
-    "op_date": "2026-12-06"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "VL TÂN BÌNH MINH",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.006,
-    "capacity": 780,
-    "op_date": "2026-12-22"
-  },
-  {
-    "zone": "2",
-    "area_id": "B16",
-    "station_name": "SG BÀ ĐIỂM",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.00999,
-    "capacity": 780,
-    "op_date": "2026-12-07"
-  },
-  {
-    "zone": "2",
-    "area_id": "B09",
-    "station_name": "SG TÂN TẠO",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0207,
-    "capacity": 780,
-    "op_date": "2026-12-09"
-  },
-  {
-    "zone": "2",
-    "area_id": "B01",
-    "station_name": "SG ĐÔNG HƯNG THUẬN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.07187,
-    "capacity": 780,
-    "op_date": "2026-12-12"
-  },
-  {
-    "zone": "3",
-    "area_id": "C10",
-    "station_name": "SG XUÂN HÒA",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.01,
-    "capacity": 780,
-    "op_date": "2026-12-14"
-  },
-  {
-    "zone": "3",
-    "area_id": "C12",
-    "station_name": "SG PHÚ NHUẬN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0053,
-    "capacity": 780,
-    "op_date": "2026-12-11"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "SG HẠNH THÔNG",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.008,
-    "capacity": 780,
-    "op_date": "2026-12-10"
-  },
-  {
-    "zone": "2",
-    "area_id": "B18",
-    "station_name": "SG HÓC MÔN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.006,
-    "capacity": 780,
-    "op_date": "2026-12-09"
-  },
-  {
-    "zone": "1",
-    "area_id": "A06",
-    "station_name": "BN HUB",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0064,
-    "capacity": 1400,
-    "op_date": "2026-12-12"
-  },
-  {
-    "zone": "5",
-    "area_id": "Z01",
-    "station_name": "DT TN",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.0066,
-    "capacity": 780,
-    "op_date": "2026-12-16"
-  },
-  {
-    "zone": "3",
-    "area_id": "C07",
-    "station_name": "DC GIA ĐỊNH",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.043,
-    "capacity": 780,
-    "op_date": "2026-12-19"
-  },
-  {
-    "zone": "3",
-    "area_id": "C01",
-    "station_name": "DC THUẬN GIAO",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.012,
-    "capacity": 780,
-    "op_date": "2026-12-13"
-  },
-  {
-    "zone": "2",
-    "area_id": "B07",
-    "station_name": "SG TÂN SƠN NHÌ",
-    "status": "Inbound",
-    "volume": 1,
-    "weight_ton": 0.009,
-    "capacity": 780,
-    "op_date": "2026-12-09"
   }
 ]
